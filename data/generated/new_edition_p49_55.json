@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0-math-slice",
-  "book_id": "SSEN_ELEM_MATH_5_1_REMIX_V1",
-  "book_title": "쎈 초등수학 5-1 (AI 신규 판본 데모)",
+  "book_id": "SSEN_ELEM_MATH_5_1_NEW_EDITION_V2",
+  "book_title": "쎈 초등수학 5-1 (출제경향 동일 신규 판본)",
   "slice_range": [
     49,
     55
@@ -90,8 +90,7 @@
               "72"
             ],
             "conclusion": "12와 9의 공배수: 36, 72, ..."
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_183",
@@ -277,8 +276,7 @@
               "144"
             ],
             "conclusion": "36과 24의 공배수: 72, 144, ... / 36과 24의 최소공배수: 72"
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_188",
@@ -302,7 +300,7 @@
             "style": "green_dashed",
             "items": [
               "12",
-              "18"
+              "16"
             ]
           },
           "answer_slot": {
@@ -313,8 +311,9 @@
             ]
           },
           "verified_answer": {
-            "공배수": "36, 72, 108",
-            "최소공배수": "36"
+            "공배수": "48, 96, 144",
+            "최소공배수": "48",
+            "final": "공배수: 48, 96, 144 / 최소공배수: 48"
           },
           "is_regenerated": true
         }
@@ -377,15 +376,15 @@
             "width": 89.5,
             "height": 26.0
           },
-          "original_text": "9와 15의 공배수 중에서 가장 작은 수를 구하시오.",
+          "original_text": "14와 21의 공배수 중에서 가장 작은 수를 구하시오.",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "45"
+            "final": "42"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_190",
@@ -401,22 +400,22 @@
             "width": 89.5,
             "height": 72.0
           },
-          "original_text": "은아는 1부터 50까지의 수를 차례로 말하면서 다음 규칙으로 놀이를 했습니다. 처음으로 손뼉을 치면서 동시에 제자리 뛰기를 해야 하는 수를 구하시오.",
+          "original_text": "지호는 1부터 60까지의 수를 차례로 말하면서 다음 규칙으로 놀이를 했습니다. 처음으로 만세를 부르면서 동시에 고개를 끄덕여야 하는 수를 구하시오.",
           "visual": {
             "component_id": "CMP_RULE_COND_BOX",
             "label": "규칙",
             "items": [
-              "8의 배수에서는 말하는 대신 손뼉을 칩니다.",
-              "12의 배수에서는 말하는 대신 제자리 뛰기를 합니다."
+              "6의 배수에서는 말하는 대신 만세를 부릅니다.",
+              "9의 배수에서는 말하는 대신 고개를 끄덕입니다."
             ]
           },
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "24"
+            "final": "18"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "TYPE_042",
@@ -442,8 +441,7 @@
             ],
             "highlights": [],
             "conclusion": "6과 10의 공배수는 6과 10의 최소공배수의 배수와 같습니다."
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_191",
@@ -466,8 +464,8 @@
             "component_id": "CMP_NUMBER_CARD",
             "style": "orange_corner",
             "items": [
-              "50",
-              "75"
+              "40",
+              "60"
             ]
           },
           "answer_slot": {
@@ -478,11 +476,11 @@
             ]
           },
           "verified_answer": {
-            "공배수": "150, 300",
-            "최소공배수의 배수": "150, 300",
-            "관계": "두 수의 공배수는 두 수의 최소공배수의 배수와 같습니다."
+            "공배수": "120, 240",
+            "최소공배수의 배수": "120, 240",
+            "final": "120, 240 (같습니다)"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_192",
@@ -498,12 +496,12 @@
             "width": 89.5,
             "height": 46.0
           },
-          "original_text": "다음 두 수의 최소공배수는 18입니다. 두 수의 공배수 중에서 두 자리 수는 모두 몇 개입니까?",
+          "original_text": "다음 두 수의 최소공배수는 24입니다. 두 수의 공배수 중에서 두 자리 수는 모두 몇 개입니까?",
           "visual": {
             "component_id": "CMP_NUMBER_CARD",
             "style": "gray_round",
             "items": [
-              "2",
+              "3",
               "■"
             ]
           },
@@ -511,16 +509,15 @@
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "5개",
+            "final": "4개",
             "values": [
-              18,
-              36,
-              54,
+              24,
+              48,
               72,
-              90
+              96
             ]
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_193",
@@ -536,15 +533,15 @@
             "width": 89.5,
             "height": 34.0
           },
-          "original_text": "어떤 두 수의 최소공배수가 42일 때 두 수의 공배수 중에서 가장 작은 세 자리 수를 구하시오.",
+          "original_text": "어떤 두 수의 최소공배수가 36일 때 두 수의 공배수 중에서 가장 작은 세 자리 수를 구하시오.",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "126"
+            "final": "108"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_194",
@@ -560,15 +557,15 @@
             "width": 89.5,
             "height": 34.0
           },
-          "original_text": "어떤 두 수의 최소공배수가 28일 때 두 수의 공배수 중에서 네 번째로 작은 수를 구하시오.",
+          "original_text": "어떤 두 수의 최소공배수가 25일 때 두 수의 공배수 중에서 다섯 번째로 작은 수를 구하시오.",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "112"
+            "final": "125"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         }
       ]
     },
@@ -652,8 +649,7 @@
                 "→ 최소공배수: 2×2×2×2×3=48"
               ]
             }
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_195",
@@ -669,12 +665,12 @@
             "width": 89.5,
             "height": 71.0
           },
-          "original_text": "45와 75를 두 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 알맞은 수를 써넣으시오.",
+          "original_text": "36과 60을 두 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 알맞은 수를 써넣으시오.",
           "visual": {
             "component_id": "CMP_FILL_BLANK_EQ",
             "rows": [
-              "45 = 1 × □    45 = 3 × □    45 = 5 × □",
-              "75 = 1 × □    75 = 3 × □    75 = 5 × □",
+              "36 = 1 × □    36 = 2 × □    36 = 3 × □",
+              "60 = 1 × □    60 = 3 × □    60 = 5 × □",
               "→ 최소공배수: □ × □ × □ = □"
             ]
           },
@@ -683,24 +679,9 @@
             "blank_count": 10
           },
           "verified_answer": {
-            "row1": [
-              45,
-              15,
-              9
-            ],
-            "row2": [
-              75,
-              25,
-              15
-            ],
-            "lcm_eq": [
-              15,
-              3,
-              5,
-              225
-            ]
+            "final": "36, 18, 12 / 60, 20, 12 / 12×3×5=180"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_196",
@@ -718,11 +699,11 @@
             "width": 89.5,
             "height": 48.0
           },
-          "original_text": "42와 63을 여러 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 1이 아닌 알맞은 수를 써넣으시오.",
+          "original_text": "30과 45를 여러 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 1이 아닌 알맞은 수를 써넣으시오.",
           "visual": {
             "component_id": "CMP_FILL_BLANK_EQ",
             "rows": [
-              "42 = □ × □ × □ ,  63 = □ × □ × □",
+              "30 = □ × □ × □ ,  45 = □ × □ × □",
               "→ 최소공배수: □ × □ × □ × □ = □"
             ]
           },
@@ -731,25 +712,9 @@
             "blank_count": 11
           },
           "verified_answer": {
-            "42": [
-              2,
-              3,
-              7
-            ],
-            "63": [
-              3,
-              3,
-              7
-            ],
-            "lcm_eq": [
-              2,
-              3,
-              3,
-              7,
-              126
-            ]
+            "final": "2×3×5, 3×3×5 / 2×3×3×5=90"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_197",
@@ -765,13 +730,13 @@
             "width": 89.5,
             "height": 58.0
           },
-          "original_text": "㉠과 ㉡을 1이 아닌 여러 수의 곱으로 나타낸 것입니다. ㉠과 ㉡의 최소공배수가 330일 때 ㉠과 ㉡에 알맞은 수를 차례로 쓰시오. (단, 같은 모양은 같은 수를 나타냅니다.)",
+          "original_text": "㉠과 ㉡을 1이 아닌 여러 수의 곱으로 나타낸 것입니다. ㉠과 ㉡의 최소공배수가 210일 때 ㉠과 ㉡에 알맞은 수를 차례로 쓰시오. (단, 같은 모양은 같은 수를 나타냅니다.)",
           "visual": {
             "component_id": "CMP_NUMBER_CARD",
             "style": "gray_round",
             "items": [
               "㉠ = ■ × 5 × ▲",
-              "㉡ = ■ × 3 × ▲"
+              "㉡ = ■ × 7 × ▲"
             ]
           },
           "answer_slot": {
@@ -779,9 +744,9 @@
             "separator": ","
           },
           "verified_answer": {
-            "final": "110, 66"
+            "final": "30, 42"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "TYPE_044",
@@ -827,8 +792,7 @@
               "highlight_mode": "lcm"
             },
             "conclusion": "최소공배수: 2×3×2×5=60"
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_198",
@@ -890,23 +854,18 @@
             "component_id": "CMP_CHOICE_BOX",
             "style": "green_pill",
             "choices": [
-              "㉠ (30, 45)",
-              "㉡ (22, 33)",
-              "㉢ (36, 48)"
+              "㉠ (24, 36)",
+              "㉡ (18, 27)",
+              "㉢ (20, 35)"
             ]
           },
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "㉡",
-            "lcms": {
-              "㉠": 90,
-              "㉡": 66,
-              "㉢": 144
-            }
+            "final": "㉡"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_200",
@@ -922,7 +881,7 @@
             "width": 89.5,
             "height": 58.0
           },
-          "original_text": "두 수 ㉠과 ㉡의 최소공배수가 100일 때 ㉠과 ㉡에 알맞은 수의 합을 구하시오.",
+          "original_text": "두 수 ㉠과 ㉡의 최소공배수가 180일 때 ㉠과 ㉡에 알맞은 수의 합을 구하시오.",
           "visual": {
             "component_id": "CMP_LADDER_DIVISION",
             "box_style": "coral_round",
@@ -938,15 +897,15 @@
               {
                 "divisor": "5",
                 "values": [
-                  "10",
-                  "25"
+                  "15",
+                  "20"
                 ],
                 "note": ""
               }
             ],
             "final_quotients": [
-              "2",
-              "5"
+              "3",
+              "4"
             ],
             "highlight_mode": "none"
           },
@@ -954,12 +913,9 @@
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "70",
-            "box": 2,
-            "㉠": 20,
-            "㉡": 50
+            "final": "105"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         }
       ]
     },
@@ -1023,8 +979,7 @@
             "example_box": "빵 20개와 과자 16개를 최대한 많은 친구들에게 남김없이 똑같이 나누어 주려고 합니다. 최대 몇 명에게 나누어 줄 수 있습니까?",
             "annotation": "↳ 20과 16의 최대공약수",
             "conclusion": "20과 16의 최대공약수는 4이므로 빵과 과자를 최대 4명에게 나누어 줄 수 있습니다."
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_201",
@@ -1136,7 +1091,7 @@
             "type": "stepwise_descriptive"
           },
           "verified_answer": {
-            "step1": "30과 45의 최대공약수는 15이므로 15상자",
+            "step1": "15상자",
             "step2": "4000 × 15 = 60000원",
             "final": "60000원"
           },
@@ -1162,8 +1117,7 @@
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "24개",
-            "interval_m": 6
+            "final": "24개"
           },
           "is_regenerated": true
         }
@@ -1232,8 +1186,7 @@
             "example_box": "놀이공원에서 코끼리 열차는 3분마다, 토끼 열차는 4분마다 출발합니다. 지금 두 열차가 동시에 출발하였다면 다음번에 두 열차가 동시에 출발하는 때는 몇 분 후입니까?",
             "annotation": "↳ 3과 4의 최소공배수",
             "conclusion": "3과 4의 최소공배수는 12이므로 다음번에 두 열차가 동시에 출발하는 때는 12분 후입니다."
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_206",
@@ -1251,15 +1204,15 @@
             "width": 89.5,
             "height": 42.0
           },
-          "original_text": "어느 공장에서 ㉮ 기계는 8일마다, ㉯ 기계는 6일마다 점검을 합니다. 오늘 두 기계를 동시에 점검하였다면 다음번에 두 기계를 동시에 점검하는 날은 며칠 후입니까?",
+          "original_text": "어느 도서관에서 ㉮ 서가는 9일마다, ㉯ 서가는 6일마다 정리를 합니다. 오늘 두 서가를 동시에 정리하였다면 다음번에 두 서가를 동시에 정리하는 날은 며칠 후입니까?",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "24일 후"
+            "final": "18일 후"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_207",
@@ -1275,15 +1228,15 @@
             "width": 89.5,
             "height": 52.0
           },
-          "original_text": "미소와 정훈이가 운동장을 일정한 빠르기로 걷고 있습니다. 미소는 5분마다, 정훈이는 4분마다 운동장을 한 바퀴 돕니다. 두 사람이 오후 4시에 출발점에서 같은 방향으로 동시에 출발할 때 다음번에 두 사람이 출발점에서 만나는 시각은 오후 몇 시 몇 분입니까?",
+          "original_text": "서연이와 현우가 공원 산책로를 일정한 빠르기로 달리고 있습니다. 서연이는 6분마다, 현우는 8분마다 산책로를 한 바퀴 돕니다. 두 사람이 오후 3시에 출발점에서 같은 방향으로 동시에 출발할 때 다음번에 두 사람이 출발점에서 만나는 시각은 오후 몇 시 몇 분입니까?",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "오후 4시 20분"
+            "final": "오후 3시 24분"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_208",
@@ -1299,15 +1252,15 @@
             "width": 89.5,
             "height": 44.0
           },
-          "original_text": "가로가 20 cm, 세로가 15 cm인 직사각형 모양의 카드를 겹치지 않게 빈틈없이 늘어놓아 정사각형 모양을 만들려고 합니다. 만들 수 있는 가장 작은 정사각형의 한 변의 길이는 몇 cm입니까?",
+          "original_text": "가로가 18 cm, 세로가 12 cm인 직사각형 모양의 타일을 겹치지 않게 빈틈없이 늘어놓아 정사각형 모양을 만들려고 합니다. 만들 수 있는 가장 작은 정사각형의 한 변의 길이는 몇 cm입니까?",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "60 cm"
+            "final": "36 cm"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_209",
@@ -1323,20 +1276,21 @@
             "width": 89.5,
             "height": 64.0
           },
-          "original_text": "끈의 한쪽 끝을 시작점으로 하여 10 cm마다 파란색 점을 찍고, 8 cm마다 노란색 점을 찍었습니다. 두 색깔의 점을 처음으로 같은 곳에 찍을 때까지 파란색 점과 노란색 점을 각각 몇 번 찍었는지 구하시오. (단, 시작점에는 점을 찍지 않습니다.)",
+          "original_text": "리본의 한쪽 끝을 시작점으로 하여 12 cm마다 빨간색 스티커를 붙이고, 9 cm마다 초록색 스티커를 붙였습니다. 두 색깔의 스티커를 처음으로 같은 곳에 붙일 때까지 빨간색 스티커와 초록색 스티커를 각각 몇 개 붙였는지 구하시오. (단, 시작점에는 붙이지 않습니다.)",
           "visual": null,
           "answer_slot": {
             "type": "labeled_two_line",
             "labels": [
-              "파란색 점",
-              "노란색 점"
+              "빨간색 스티커",
+              "초록색 스티커"
             ]
           },
           "verified_answer": {
-            "파란색 점": "4번",
-            "노란색 점": "5번"
+            "빨간색 스티커": "3개",
+            "초록색 스티커": "4개",
+            "final": "빨간색 3개, 초록색 4개"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_210",
@@ -1354,18 +1308,18 @@
             "width": 89.5,
             "height": 135.0
           },
-          "original_text": "정선이는 2일마다, 민호는 5일마다 운동을 합니다. 두 사람이 7월 1일에 같이 운동을 했다면 7월 한 달 동안 두 사람은 운동을 모두 몇 번 같이 하게 되는지 풀이 과정을 쓰고, 답을 구하시오.",
+          "original_text": "하윤이는 3일마다, 도윤이는 4일마다 수영장에 갑니다. 두 사람이 5월 1일에 같이 수영장에 갔다면 5월 한 달 동안 두 사람은 수영장에 모두 몇 번 같이 가게 되는지 풀이 과정을 쓰고, 답을 구하시오.",
           "visual": {
             "component_id": "CMP_STEPWISE_WRITING",
             "steps": [
               {
                 "step": "1단계",
-                "prompt": "7월 한 달 동안 두 사람이 같이 운동을 하는 날 모두 구하기",
+                "prompt": "5월 한 달 동안 두 사람이 같이 수영장에 가는 날 모두 구하기",
                 "lines": 3
               },
               {
                 "step": "2단계",
-                "prompt": "7월 한 달 동안 두 사람은 운동을 모두 몇 번 같이 하게 되는지 구하기",
+                "prompt": "5월 한 달 동안 두 사람은 수영장에 모두 몇 번 같이 가게 되는지 구하기",
                 "lines": 2
               }
             ]
@@ -1374,11 +1328,11 @@
             "type": "stepwise_descriptive"
           },
           "verified_answer": {
-            "step1": "7월 1일, 11일, 21일, 31일",
-            "step2": "4번",
-            "final": "4번"
+            "step1": "5월 1일, 13일, 25일",
+            "step2": "3번",
+            "final": "3번"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         }
       ]
     },
@@ -1474,8 +1428,7 @@
               "highlight_mode": "gcd",
               "result_text": "최대공약수: 2×3=6"
             }
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_211",
@@ -1519,7 +1472,7 @@
             "width": 89.5,
             "height": 112.0
           },
-          "original_text": "32와 56을 어떤 수로 나누면 두 수 모두 나누어떨어집니다. 어떤 수가 될 수 있는 수 중에서 1보다 큰 수는 모두 몇 개인지 풀이 과정을 쓰고, 답을 구하시오.",
+          "original_text": "36과 60을 어떤 수로 나누면 두 수 모두 나누어떨어집니다. 어떤 수가 될 수 있는 수 중에서 1보다 큰 수는 모두 몇 개인지 풀이 과정을 쓰고, 답을 구하시오.",
           "visual": {
             "component_id": "CMP_STEPWISE_WRITING",
             "steps": [
@@ -1539,11 +1492,11 @@
             "type": "stepwise_descriptive"
           },
           "verified_answer": {
-            "step1": "1, 2, 4, 8",
-            "step2": "3개",
-            "final": "3개"
+            "step1": "1, 2, 3, 4, 6, 12",
+            "step2": "5개",
+            "final": "5개"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_213",
@@ -1564,17 +1517,17 @@
             "component_id": "CMP_NUMBER_CARD",
             "style": "coral_round",
             "items": [
-              "16 ÷ ㉠ = ■ … 4",
-              "22 ÷ ㉠ = ▲ … 4"
+              "21 ÷ ㉠ = ■ … 3",
+              "30 ÷ ㉠ = ▲ … 3"
             ]
           },
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "6"
+            "final": "9"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_214",
@@ -1590,15 +1543,15 @@
             "width": 89.5,
             "height": 38.0
           },
-          "original_text": "어떤 수로 40을 나누면 나머지가 4이고, 63을 나누면 나머지가 3입니다. 어떤 수가 될 수 있는 수를 모두 구하시오.",
+          "original_text": "어떤 수로 44를 나누면 나머지가 4이고, 65를 나누면 나머지가 5입니다. 어떤 수가 될 수 있는 수를 모두 구하시오.",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "6, 12"
+            "final": "10, 20"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "TYPE_048",
@@ -1649,8 +1602,7 @@
               "highlight_mode": "lcm",
               "result_text": "최소공배수: 2×5×2×3=60"
             }
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_215",
@@ -1745,17 +1697,17 @@
             "component_id": "CMP_RULE_COND_BOX",
             "label": "조건",
             "items": [
-              "100보다 크고 150보다 작은 수입니다.",
-              "5로 나누어도, 6으로 나누어도 나누어떨어집니다."
+              "150보다 크고 200보다 작은 수입니다.",
+              "6으로 나누어도, 14로 나누어도 나누어떨어집니다."
             ]
           },
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "120"
+            "final": "168"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_217",
@@ -1771,7 +1723,7 @@
             "width": 89.5,
             "height": 112.0
           },
-          "original_text": "10으로 나누어도, 14로 나누어도 나머지가 2인 어떤 수가 있습니다. 어떤 수 중에서 가장 작은 두 자리 수를 구하시오.",
+          "original_text": "12로 나누어도, 16으로 나누어도 나머지가 3인 어떤 수가 있습니다. 어떤 수 중에서 가장 작은 두 자리 수를 구하시오.",
           "visual": {
             "component_id": "CMP_CHOICE_BOX",
             "style": "subquestions_with_choice",
@@ -1779,11 +1731,11 @@
               {
                 "no": "(1)",
                 "text": "알맞은 말에 ○표 하시오.",
-                "choice_box": "어떤 수에서 2를 뺀 수는 10과 14의 [ 공약수 , 공배수 ]입니다."
+                "choice_box": "어떤 수에서 3을 뺀 수는 12와 16의 [ 공약수 , 공배수 ]입니다."
               },
               {
                 "no": "(2)",
-                "text": "10과 14의 공배수 중에서 가장 작은 수를 구하시오."
+                "text": "12와 16의 공배수 중에서 가장 작은 수를 구하시오."
               },
               {
                 "no": "(3)",
@@ -1796,10 +1748,11 @@
           },
           "verified_answer": {
             "(1)": "공배수",
-            "(2)": "70",
-            "(3)": "72"
+            "(2)": "48",
+            "(3)": "51",
+            "final": "(1) 공배수, (2) 48, (3) 51"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_218",
@@ -1815,15 +1768,15 @@
             "width": 89.5,
             "height": 40.0
           },
-          "original_text": "어떤 수를 6으로 나누면 나머지가 5이고, 7로 나누면 나머지가 6입니다. 어떤 수 중에서 가장 작은 수를 구하시오.",
+          "original_text": "어떤 수를 8로 나누면 나머지가 7이고, 9로 나누면 나머지가 8입니다. 어떤 수 중에서 가장 작은 수를 구하시오.",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "41"
+            "final": "71"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "TYPE_049",
@@ -1864,8 +1817,7 @@
               "[1단계] ㉠에 알맞은 수 구하기 → 27과 어떤 수의 최소공배수는 108이므로 9×3×㉠=108, 27×㉠=108, ㉠=4",
               "[2단계] 어떤 수 구하기 → (어떤 수)=9×㉠=9×4=36"
             ]
-          },
-          "is_regenerated": false
+          }
         },
         {
           "block_id": "PROB_219",
@@ -1907,15 +1859,15 @@
             "width": 89.5,
             "height": 38.0
           },
-          "original_text": "최대공약수는 28이고 최소공배수는 168인 두 수가 있습니다. 두 수 중 한 수가 84일 때 다른 한 수를 구하시오.",
+          "original_text": "최대공약수는 18이고 최소공배수는 108인 두 수가 있습니다. 두 수 중 한 수가 36일 때 다른 한 수를 구하시오.",
           "visual": null,
           "answer_slot": {
             "type": "bracket_single"
           },
           "verified_answer": {
-            "final": "56"
+            "final": "54"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         },
         {
           "block_id": "PROB_221",
@@ -1931,16 +1883,16 @@
             "width": 89.5,
             "height": 40.0
           },
-          "original_text": "최대공약수가 15이고 최소공배수가 150인 두 수를 각각 구하시오. (단, 두 수는 모두 두 자리 수입니다.)",
+          "original_text": "최대공약수가 12이고 최소공배수가 144인 두 수를 각각 구하시오. (단, 두 수는 모두 두 자리 수입니다.)",
           "visual": null,
           "answer_slot": {
             "type": "bracket_pair",
             "separator": ","
           },
           "verified_answer": {
-            "final": "30, 75"
+            "final": "36, 48"
           },
-          "is_regenerated": false
+          "is_regenerated": true
         }
       ]
     }

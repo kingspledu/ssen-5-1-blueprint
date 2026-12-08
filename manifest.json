@@ -40,7 +40,10 @@
       "data/schemas/original_textbook.schema.json"
     ],
     "generated_demo": [
-      "data/generated/new_edition_p49_55.json"
+      "data/generated/new_edition_p49_55.json",
+      "docs/trend_analysis_p49_55.md",
+      "output/ssen_5_1_new_edition_p49_55.pdf",
+      "output/ssen_5_1_new_edition_p49_55_answers.pdf"
     ],
     "assets_original_300dpi": [
       "assets/original_pages/page_049.jpeg",
