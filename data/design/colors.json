@@ -1,0 +1,25 @@
+{
+  "palette": {
+    "paper_bg": "#FFFFFF",
+    "ink_primary": "#222222",
+    "ink_secondary": "#555555",
+    "rule_divider": "#9E9E9E",
+    "type_green_badge": "#4E9A47",
+    "type_green_pill_bg": "#A6D9B5",
+    "type_purple_badge": "#8E5278",
+    "type_orange_badge": "#D86A43",
+    "type_header_strip_bg": "#E6E6E7",
+    "unit_tab_lime": "#C8DE6A",
+    "badge_b_minus": "#4EA9D1",
+    "badge_b_zero": "#7B8C68",
+    "badge_b_plus": "#C95275",
+    "badge_representative": "#E57A3B",
+    "badge_step_yellow": "#E9D99B",
+    "highlight_pink_text": "#C83E6B",
+    "highlight_pink_fill": "#F8D5DE",
+    "table_header_blue": "#B2D5F6",
+    "box_border_gray": "#8D8D8D",
+    "box_accent_orange": "#F29C38",
+    "box_accent_coral": "#E8A298"
+  }
+}

@@ -1,0 +1,403 @@
+{
+  "total_entries": 49,
+  "entries": [
+    {
+      "page_id": "PAGE_049",
+      "block_id": "TYPE_040",
+      "kind": "type_concept",
+      "text": "유형 040 공배수 구하기 공배수: 두 수의 공통된 배수"
+    },
+    {
+      "page_id": "PAGE_049",
+      "block_id": "PROB_183",
+      "kind": "problem",
+      "difficulty": "B-",
+      "tags": [],
+      "text": "빈칸에 가장 작은 수부터 써넣고, 4와 8의 공배수를 가장 작은 수부터 차례로 3개 쓰시오."
+    },
+    {
+      "page_id": "PAGE_049",
+      "block_id": "PROB_184",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "6과 4의 공배수를 가장 작은 수부터 차례로 3개 쓰시오."
+    },
+    {
+      "page_id": "PAGE_049",
+      "block_id": "PROB_185",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "30부터 80까지의 수 중에서 6과 8의 공배수는 모두 몇 개인지 구하시오."
+    },
+    {
+      "page_id": "PAGE_049",
+      "block_id": "PROB_186",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "16과 24의 공배수 중에서 100보다 작은 수를 모두 구하시오."
+    },
+    {
+      "page_id": "PAGE_049",
+      "block_id": "PROB_187",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "30과 18의 공배수 중에서 가장 작은 세 자리 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_049",
+      "block_id": "TYPE_041",
+      "kind": "type_concept",
+      "text": "유형 041 최소공배수 구하기 ; 공배수 이용 최소공배수: 두 수의 공배수 중에서 가장 작은 수"
+    },
+    {
+      "page_id": "PAGE_049",
+      "block_id": "PROB_188",
+      "kind": "problem",
+      "difficulty": "B-",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "두 수의 공배수를 가장 작은 수부터 차례로 3개 쓰고, 최소공배수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_050",
+      "block_id": "PROB_189",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "9와 15의 공배수 중에서 가장 작은 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_050",
+      "block_id": "PROB_190",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "은아는 1부터 50까지의 수를 차례로 말하면서 다음 규칙으로 놀이를 했습니다. 처음으로 손뼉을 치면서 동시에 제자리 뛰기를 해야 하는 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_050",
+      "block_id": "TYPE_042",
+      "kind": "type_concept",
+      "text": "유형 042 공배수와 최소공배수의 관계 두 수의 공배수는 두 수의 최소공배수의 배수와 같습니다."
+    },
+    {
+      "page_id": "PAGE_050",
+      "block_id": "PROB_191",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "두 수의 공배수와 두 수의 최소공배수의 배수를 가장 작은 수부터 차례로 2개씩 쓰고, 그 관계를 쓰시오."
+    },
+    {
+      "page_id": "PAGE_050",
+      "block_id": "PROB_192",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "다음 두 수의 최소공배수는 18입니다. 두 수의 공배수 중에서 두 자리 수는 모두 몇 개입니까?"
+    },
+    {
+      "page_id": "PAGE_050",
+      "block_id": "PROB_193",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "어떤 두 수의 최소공배수가 42일 때 두 수의 공배수 중에서 가장 작은 세 자리 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_050",
+      "block_id": "PROB_194",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "어떤 두 수의 최소공배수가 28일 때 두 수의 공배수 중에서 네 번째로 작은 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "TYPE_043",
+      "kind": "type_concept",
+      "text": "유형 043 최소공배수 구하기 ; 곱셈식 이용 16과 12의 최소공배수 구하기"
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "PROB_195",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "45와 75를 두 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 알맞은 수를 써넣으시오."
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "PROB_196",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "42와 63을 여러 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 1이 아닌 알맞은 수를 써넣으시오."
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "PROB_197",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "㉠과 ㉡을 1이 아닌 여러 수의 곱으로 나타낸 것입니다. ㉠과 ㉡의 최소공배수가 330일 때 ㉠과 ㉡에 알맞은 수를 차례로 쓰시오. (단, 같은 모양은 같은 수를 나타냅니다.)"
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "TYPE_044",
+      "kind": "type_concept",
+      "text": "유형 044 최소공배수 구하기 ; 나눗셈 이용 12와 30의 최소공배수 구하기"
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "PROB_198",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "두 수의 최소공배수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "PROB_199",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "두 수의 최소공배수가 가장 작은 것을 찾아 기호를 쓰시오."
+    },
+    {
+      "page_id": "PAGE_051",
+      "block_id": "PROB_200",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "두 수 ㉠과 ㉡의 최소공배수가 100일 때 ㉠과 ㉡에 알맞은 수의 합을 구하시오."
+    },
+    {
+      "page_id": "PAGE_052",
+      "block_id": "TYPE_045",
+      "kind": "type_concept",
+      "text": "유형 045 최대공약수의 활용 "
+    },
+    {
+      "page_id": "PAGE_052",
+      "block_id": "PROB_201",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "연필 36자루와 공책 40권을 최대한 많은 학생들에게 남김없이 똑같이 나누어 주려고 합니다. 최대 몇 명에게 나누어 줄 수 있습니까?"
+    },
+    {
+      "page_id": "PAGE_052",
+      "block_id": "PROB_202",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "길이가 각각 50 cm, 30 cm인 두 철사를 똑같은 길이로 남김없이 자르려고 합니다. 한 도막의 길이를 최대한 길게 자르면 자른 철사의 한 도막의 길이는 몇 cm가 되는지 구하시오."
+    },
+    {
+      "page_id": "PAGE_052",
+      "block_id": "PROB_203",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "가로가 64 cm, 세로가 56 cm인 직사각형 모양의 종이를 크기가 같은 정사각형 모양으로 남는 부분 없이 자르려고 합니다. 자를 수 있는 가장 큰 정사각형의 한 변의 길이는 몇 cm입니까?"
+    },
+    {
+      "page_id": "PAGE_052",
+      "block_id": "PROB_204",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [
+        "서술형"
+      ],
+      "text": "과일 가게에서 사과 24개와 배 36개를 최대한 많은 봉지에 남김없이 똑같이 나누어 담으려고 합니다. 봉지 한 개에 5000원씩 받고 판다면 판매 금액은 모두 얼마인지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_052",
+      "block_id": "PROB_205",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "가로가 52 m, 세로가 40 m인 직사각형 모양의 목장이 있습니다. 목장의 가장자리를 따라 일정한 간격으로 말뚝을 박아 울타리를 설치하려고 합니다. 네 모퉁이에는 반드시 말뚝을 박아야 하고, 말뚝은 가장 적게 사용하려고 할 때 울타리를 설치하는 데 필요한 말뚝은 모두 몇 개입니까?"
+    },
+    {
+      "page_id": "PAGE_053",
+      "block_id": "TYPE_046",
+      "kind": "type_concept",
+      "text": "유형 046 최소공배수의 활용 "
+    },
+    {
+      "page_id": "PAGE_053",
+      "block_id": "PROB_206",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "어느 공장에서 ㉮ 기계는 8일마다, ㉯ 기계는 6일마다 점검을 합니다. 오늘 두 기계를 동시에 점검하였다면 다음번에 두 기계를 동시에 점검하는 날은 며칠 후입니까?"
+    },
+    {
+      "page_id": "PAGE_053",
+      "block_id": "PROB_207",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "미소와 정훈이가 운동장을 일정한 빠르기로 걷고 있습니다. 미소는 5분마다, 정훈이는 4분마다 운동장을 한 바퀴 돕니다. 두 사람이 오후 4시에 출발점에서 같은 방향으로 동시에 출발할 때 다음번에 두 사람이 출발점에서 만나는 시각은 오후 몇 시 몇 분입니까?"
+    },
+    {
+      "page_id": "PAGE_053",
+      "block_id": "PROB_208",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "가로가 20 cm, 세로가 15 cm인 직사각형 모양의 카드를 겹치지 않게 빈틈없이 늘어놓아 정사각형 모양을 만들려고 합니다. 만들 수 있는 가장 작은 정사각형의 한 변의 길이는 몇 cm입니까?"
+    },
+    {
+      "page_id": "PAGE_053",
+      "block_id": "PROB_209",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "끈의 한쪽 끝을 시작점으로 하여 10 cm마다 파란색 점을 찍고, 8 cm마다 노란색 점을 찍었습니다. 두 색깔의 점을 처음으로 같은 곳에 찍을 때까지 파란색 점과 노란색 점을 각각 몇 번 찍었는지 구하시오. (단, 시작점에는 점을 찍지 않습니다.)"
+    },
+    {
+      "page_id": "PAGE_053",
+      "block_id": "PROB_210",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [
+        "서술형"
+      ],
+      "text": "정선이는 2일마다, 민호는 5일마다 운동을 합니다. 두 사람이 7월 1일에 같이 운동을 했다면 7월 한 달 동안 두 사람은 운동을 모두 몇 번 같이 하게 되는지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_054",
+      "block_id": "TYPE_047",
+      "kind": "type_concept",
+      "text": "유형 047 어떤 수 구하기 ; 공약수 18과 24를 어떤 수로 나누면 두 수 모두 나누어떨어질 때 어떤 수 중에서 가장 큰 수 구하기"
+    },
+    {
+      "page_id": "PAGE_054",
+      "block_id": "PROB_211",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "54와 81을 어떤 수로 나누면 두 수 모두 나누어떨어집니다. 어떤 수 중에서 가장 큰 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_054",
+      "block_id": "PROB_212",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "서술형"
+      ],
+      "text": "32와 56을 어떤 수로 나누면 두 수 모두 나누어떨어집니다. 어떤 수가 될 수 있는 수 중에서 1보다 큰 수는 모두 몇 개인지 풀이 과정을 쓰고, 답을 구하시오."
+    },
+    {
+      "page_id": "PAGE_054",
+      "block_id": "PROB_213",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "㉠에 알맞은 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_054",
+      "block_id": "PROB_214",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "어떤 수로 40을 나누면 나머지가 4이고, 63을 나누면 나머지가 3입니다. 어떤 수가 될 수 있는 수를 모두 구하시오."
+    },
+    {
+      "page_id": "PAGE_054",
+      "block_id": "TYPE_048",
+      "kind": "type_concept",
+      "text": "유형 048 어떤 수 구하기 ; 공배수 20으로 나누어도, 30으로 나누어도 나누어떨어지는 어떤 수가 있을 때 어떤 수 중에서 가장 작은 수 구하기"
+    },
+    {
+      "page_id": "PAGE_054",
+      "block_id": "PROB_215",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "8로 나누어도, 12로 나누어도 나누어떨어지는 어떤 수가 있습니다. 어떤 수 중에서 가장 작은 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_055",
+      "block_id": "PROB_216",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "다음 조건을 모두 만족하는 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_055",
+      "block_id": "PROB_217",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "10으로 나누어도, 14로 나누어도 나머지가 2인 어떤 수가 있습니다. 어떤 수 중에서 가장 작은 두 자리 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_055",
+      "block_id": "PROB_218",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "어떤 수를 6으로 나누면 나머지가 5이고, 7로 나누면 나머지가 6입니다. 어떤 수 중에서 가장 작은 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_055",
+      "block_id": "TYPE_049",
+      "kind": "type_concept",
+      "text": "유형 049 어떤 수 구하기 ; 최대공약수, 최소공배수 27과 어떤 수의 최대공약수는 9이고 최소공배수는 108일 때 어떤 수 구하기"
+    },
+    {
+      "page_id": "PAGE_055",
+      "block_id": "PROB_219",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "text": "어떤 수와 48의 최대공약수는 16이고 최소공배수는 240입니다. 어떤 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_055",
+      "block_id": "PROB_220",
+      "kind": "problem",
+      "difficulty": "B0",
+      "tags": [],
+      "text": "최대공약수는 28이고 최소공배수는 168인 두 수가 있습니다. 두 수 중 한 수가 84일 때 다른 한 수를 구하시오."
+    },
+    {
+      "page_id": "PAGE_055",
+      "block_id": "PROB_221",
+      "kind": "problem",
+      "difficulty": "B+",
+      "tags": [],
+      "text": "최대공약수가 15이고 최소공배수가 150인 두 수를 각각 구하시오. (단, 두 수는 모두 두 자리 수입니다.)"
+    }
+  ]
+}

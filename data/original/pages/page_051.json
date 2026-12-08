@@ -1,0 +1,383 @@
+{
+  "page_id": "PAGE_051",
+  "page_number": 51,
+  "side": "recto",
+  "unit_id": "UNIT_002",
+  "stage_id": "STAGE_B2",
+  "page_type": "type_practice_two_column",
+  "dimensions_mm": {
+    "width": 217.77,
+    "height": 296.69
+  },
+  "frame": {
+    "component_id": "CMP_PAGE_FRAME_RECTO",
+    "top_right_ref": "빠른 정답 04쪽, 자세한 풀이 27쪽",
+    "unit_tab": {
+      "number": 2,
+      "label": "단원",
+      "color": "#B5D36A"
+    },
+    "footer_unit_title": "2. 약수와 배수",
+    "footer_page_number": "051",
+    "column_divider_x_mm": 106.5
+  },
+  "columns": {
+    "left": [
+      "TYPE_043",
+      "PROB_195",
+      "PROB_196",
+      "PROB_197"
+    ],
+    "right": [
+      "TYPE_044",
+      "PROB_198",
+      "PROB_199",
+      "PROB_200"
+    ]
+  },
+  "reading_order": [
+    "TYPE_043",
+    "PROB_195",
+    "PROB_196",
+    "PROB_197",
+    "TYPE_044",
+    "PROB_198",
+    "PROB_199",
+    "PROB_200"
+  ],
+  "blocks": [
+    {
+      "block_id": "TYPE_043",
+      "column": "left",
+      "component_id": "CMP_TYPE_CONCEPT_BOX",
+      "variant": "basic_green",
+      "type_number": "043",
+      "title": "최소공배수 구하기 ; 곱셈식 이용",
+      "concept_ref": "045쪽 2-6",
+      "special_tag": null,
+      "position_mm": {
+        "x": 15.0,
+        "y": 25.5,
+        "width": 86.0,
+        "height": 51.0
+      },
+      "content": {
+        "summary": "16과 12의 최소공배수 구하기",
+        "two_subcolumns": {
+          "left_title": "[두 수의 곱]",
+          "left_lines": [
+            "16=1×16   12=1×12",
+            "16=2×8    12=2×6",
+            "16=4×4    12=3×4",
+            "→ 최소공배수: 4×4×3=48"
+          ],
+          "right_title": "[여러 수의 곱]",
+          "right_lines": [
+            "16=2×2×2×2",
+            "12=2×2×3",
+            "→ 최소공배수: 2×2×2×2×3=48"
+          ]
+        }
+      }
+    },
+    {
+      "block_id": "PROB_195",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 195,
+      "type_ref": "TYPE_043",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 11.5,
+        "y": 80.5,
+        "width": 89.5,
+        "height": 71.0
+      },
+      "original_text": "45와 75를 두 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 알맞은 수를 써넣으시오.",
+      "visual": {
+        "component_id": "CMP_FILL_BLANK_EQ",
+        "rows": [
+          "45 = 1 × □    45 = 3 × □    45 = 5 × □",
+          "75 = 1 × □    75 = 3 × □    75 = 5 × □",
+          "→ 최소공배수: □ × □ × □ = □"
+        ]
+      },
+      "answer_slot": {
+        "type": "inline_blank",
+        "blank_count": 10
+      },
+      "verified_answer": {
+        "row1": [
+          45,
+          15,
+          9
+        ],
+        "row2": [
+          75,
+          25,
+          15
+        ],
+        "lcm_eq": [
+          15,
+          3,
+          5,
+          225
+        ]
+      }
+    },
+    {
+      "block_id": "PROB_196",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 196,
+      "type_ref": "TYPE_043",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "position_mm": {
+        "x": 11.5,
+        "y": 160.0,
+        "width": 89.5,
+        "height": 48.0
+      },
+      "original_text": "42와 63을 여러 수의 곱으로 나타내어 최소공배수를 구하려고 합니다. □ 안에 1이 아닌 알맞은 수를 써넣으시오.",
+      "visual": {
+        "component_id": "CMP_FILL_BLANK_EQ",
+        "rows": [
+          "42 = □ × □ × □ ,  63 = □ × □ × □",
+          "→ 최소공배수: □ × □ × □ × □ = □"
+        ]
+      },
+      "answer_slot": {
+        "type": "inline_blank",
+        "blank_count": 11
+      },
+      "verified_answer": {
+        "42": [
+          2,
+          3,
+          7
+        ],
+        "63": [
+          3,
+          3,
+          7
+        ],
+        "lcm_eq": [
+          2,
+          3,
+          3,
+          7,
+          126
+        ]
+      }
+    },
+    {
+      "block_id": "PROB_197",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 197,
+      "type_ref": "TYPE_043",
+      "difficulty": "B+",
+      "tags": [],
+      "position_mm": {
+        "x": 11.5,
+        "y": 216.0,
+        "width": 89.5,
+        "height": 58.0
+      },
+      "original_text": "㉠과 ㉡을 1이 아닌 여러 수의 곱으로 나타낸 것입니다. ㉠과 ㉡의 최소공배수가 330일 때 ㉠과 ㉡에 알맞은 수를 차례로 쓰시오. (단, 같은 모양은 같은 수를 나타냅니다.)",
+      "visual": {
+        "component_id": "CMP_NUMBER_CARD",
+        "style": "gray_round",
+        "items": [
+          "㉠ = ■ × 5 × ▲",
+          "㉡ = ■ × 3 × ▲"
+        ]
+      },
+      "answer_slot": {
+        "type": "bracket_pair",
+        "separator": ","
+      },
+      "verified_answer": {
+        "final": "110, 66"
+      }
+    },
+    {
+      "block_id": "TYPE_044",
+      "column": "right",
+      "component_id": "CMP_TYPE_CONCEPT_BOX",
+      "variant": "basic_green",
+      "type_number": "044",
+      "title": "최소공배수 구하기 ; 나눗셈 이용",
+      "concept_ref": "045쪽 2-6",
+      "special_tag": null,
+      "position_mm": {
+        "x": 111.0,
+        "y": 25.5,
+        "width": 86.0,
+        "height": 42.5
+      },
+      "content": {
+        "summary": "12와 30의 최소공배수 구하기",
+        "ladder": {
+          "component_id": "CMP_LADDER_DIVISION",
+          "steps": [
+            {
+              "divisor": "2",
+              "values": [
+                "12",
+                "30"
+              ],
+              "note": "12와 30의 공약수"
+            },
+            {
+              "divisor": "3",
+              "values": [
+                "6",
+                "15"
+              ],
+              "note": "6과 15의 공약수"
+            }
+          ],
+          "final_quotients": [
+            "2",
+            "5"
+          ],
+          "highlight_mode": "lcm"
+        },
+        "conclusion": "최소공배수: 2×3×2×5=60"
+      }
+    },
+    {
+      "block_id": "PROB_198",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 198,
+      "type_ref": "TYPE_044",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "position_mm": {
+        "x": 107.5,
+        "y": 72.0,
+        "width": 89.5,
+        "height": 51.0
+      },
+      "original_text": "두 수의 최소공배수를 구하시오.",
+      "visual": {
+        "component_id": "CMP_LADDER_DIVISION",
+        "box_style": "orange_corner",
+        "steps": [
+          {
+            "divisor": "",
+            "values": [
+              "27",
+              "36"
+            ],
+            "note": ""
+          }
+        ],
+        "final_quotients": [],
+        "highlight_mode": "none"
+      },
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "108"
+      }
+    },
+    {
+      "block_id": "PROB_199",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 199,
+      "type_ref": "TYPE_044",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 107.5,
+        "y": 141.0,
+        "width": 89.5,
+        "height": 45.0
+      },
+      "original_text": "두 수의 최소공배수가 가장 작은 것을 찾아 기호를 쓰시오.",
+      "visual": {
+        "component_id": "CMP_CHOICE_BOX",
+        "style": "green_pill",
+        "choices": [
+          "㉠ (30, 45)",
+          "㉡ (22, 33)",
+          "㉢ (36, 48)"
+        ]
+      },
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "㉡",
+        "lcms": {
+          "㉠": 90,
+          "㉡": 66,
+          "㉢": 144
+        }
+      }
+    },
+    {
+      "block_id": "PROB_200",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 200,
+      "type_ref": "TYPE_044",
+      "difficulty": "B+",
+      "tags": [],
+      "position_mm": {
+        "x": 107.5,
+        "y": 204.0,
+        "width": 89.5,
+        "height": 58.0
+      },
+      "original_text": "두 수 ㉠과 ㉡의 최소공배수가 100일 때 ㉠과 ㉡에 알맞은 수의 합을 구하시오.",
+      "visual": {
+        "component_id": "CMP_LADDER_DIVISION",
+        "box_style": "coral_round",
+        "steps": [
+          {
+            "divisor": "□",
+            "values": [
+              "㉠",
+              "㉡"
+            ],
+            "note": ""
+          },
+          {
+            "divisor": "5",
+            "values": [
+              "10",
+              "25"
+            ],
+            "note": ""
+          }
+        ],
+        "final_quotients": [
+          "2",
+          "5"
+        ],
+        "highlight_mode": "none"
+      },
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "70",
+        "box": 2,
+        "㉠": 20,
+        "㉡": 50
+      }
+    }
+  ]
+}

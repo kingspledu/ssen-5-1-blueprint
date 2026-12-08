@@ -1,0 +1,98 @@
+{
+  "unit": "2. 약수와 배수",
+  "grade_level": "초등 5학년 1학기",
+  "types": [
+    {
+      "type_id": "TYPE_040",
+      "concept": "공배수 구하기",
+      "operation": "common_multiples",
+      "difficulty_dist": {
+        "B-": 1,
+        "B0": 3,
+        "B+": 1
+      }
+    },
+    {
+      "type_id": "TYPE_041",
+      "concept": "최소공배수 구하기(공배수 이용)",
+      "operation": "lcm_by_listing",
+      "difficulty_dist": {
+        "B-": 1,
+        "B0": 1,
+        "B+": 1
+      }
+    },
+    {
+      "type_id": "TYPE_042",
+      "concept": "공배수와 최소공배수의 관계",
+      "operation": "multiples_of_lcm",
+      "difficulty_dist": {
+        "B0": 3,
+        "B+": 1
+      }
+    },
+    {
+      "type_id": "TYPE_043",
+      "concept": "최소공배수 구하기(곱셈식 이용)",
+      "operation": "lcm_by_factorization",
+      "difficulty_dist": {
+        "B0": 2,
+        "B+": 1
+      }
+    },
+    {
+      "type_id": "TYPE_044",
+      "concept": "최소공배수 구하기(나눗셈 이용)",
+      "operation": "lcm_by_ladder",
+      "difficulty_dist": {
+        "B0": 2,
+        "B+": 1
+      }
+    },
+    {
+      "type_id": "TYPE_045",
+      "concept": "최대공약수의 활용",
+      "operation": "gcd_word_problem",
+      "difficulty_dist": {
+        "B0": 3,
+        "B+": 2
+      }
+    },
+    {
+      "type_id": "TYPE_046",
+      "concept": "최소공배수의 활용",
+      "operation": "lcm_word_problem",
+      "difficulty_dist": {
+        "B0": 3,
+        "B+": 2
+      }
+    },
+    {
+      "type_id": "TYPE_047",
+      "concept": "어떤 수 구하기(공약수)",
+      "operation": "find_divisor_with_remainder",
+      "difficulty_dist": {
+        "B0": 2,
+        "B+": 2
+      }
+    },
+    {
+      "type_id": "TYPE_048",
+      "concept": "어떤 수 구하기(공배수)",
+      "operation": "find_multiple_with_remainder",
+      "difficulty_dist": {
+        "B0": 2,
+        "B+": 2
+      }
+    },
+    {
+      "type_id": "TYPE_049",
+      "concept": "어떤 수 구하기(최대공약수, 최소공배수)",
+      "operation": "gcd_lcm_product_relation",
+      "difficulty_dist": {
+        "B0": 2,
+        "B+": 1
+      }
+    }
+  ]
+}

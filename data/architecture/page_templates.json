@@ -1,0 +1,74 @@
+{
+  "page_size_mm": {
+    "width": 217.77,
+    "height": 296.69
+  },
+  "templates": [
+    {
+      "template_id": "TPL_RECTO_2COL",
+      "side": "recto",
+      "applies_to": [
+        "PAGE_049",
+        "PAGE_051",
+        "PAGE_053",
+        "PAGE_055"
+      ],
+      "margins_mm": {
+        "top": 14.0,
+        "bottom": 16.0,
+        "inner_left": 11.5,
+        "outer_right": 20.5
+      },
+      "columns": {
+        "count": 2,
+        "divider_x_mm": 106.5,
+        "left_col_x_mm": [
+          11.5,
+          101.0
+        ],
+        "right_col_x_mm": [
+          107.5,
+          197.0
+        ]
+      },
+      "fixed_chrome": [
+        "top_right_answer_ref",
+        "right_edge_unit_tab",
+        "bottom_right_unit_and_page",
+        "center_vertical_rule"
+      ]
+    },
+    {
+      "template_id": "TPL_VERSO_2COL",
+      "side": "verso",
+      "applies_to": [
+        "PAGE_050",
+        "PAGE_052",
+        "PAGE_054"
+      ],
+      "margins_mm": {
+        "top": 12.0,
+        "bottom": 16.0,
+        "outer_left": 20.5,
+        "inner_right": 10.0
+      },
+      "columns": {
+        "count": 2,
+        "divider_x_mm": 115.0,
+        "left_col_x_mm": [
+          20.5,
+          110.5
+        ],
+        "right_col_x_mm": [
+          116.5,
+          206.0
+        ]
+      },
+      "fixed_chrome": [
+        "top_left_stage_emblem",
+        "bottom_left_page_number",
+        "center_vertical_rule"
+      ]
+    }
+  ]
+}

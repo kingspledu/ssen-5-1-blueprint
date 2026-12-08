@@ -1,0 +1,313 @@
+{
+  "page_id": "PAGE_049",
+  "page_number": 49,
+  "side": "recto",
+  "unit_id": "UNIT_002",
+  "stage_id": "STAGE_B2",
+  "page_type": "type_practice_two_column",
+  "dimensions_mm": {
+    "width": 217.77,
+    "height": 296.69
+  },
+  "frame": {
+    "component_id": "CMP_PAGE_FRAME_RECTO",
+    "top_right_ref": "빠른 정답 04쪽, 자세한 풀이 26쪽",
+    "unit_tab": {
+      "number": 2,
+      "label": "단원",
+      "color": "#B5D36A"
+    },
+    "footer_unit_title": "2. 약수와 배수",
+    "footer_page_number": "049",
+    "column_divider_x_mm": 106.5
+  },
+  "columns": {
+    "left": [
+      "TYPE_040",
+      "PROB_183",
+      "PROB_184",
+      "PROB_185"
+    ],
+    "right": [
+      "PROB_186",
+      "PROB_187",
+      "TYPE_041",
+      "PROB_188"
+    ]
+  },
+  "reading_order": [
+    "TYPE_040",
+    "PROB_183",
+    "PROB_184",
+    "PROB_185",
+    "PROB_186",
+    "PROB_187",
+    "TYPE_041",
+    "PROB_188"
+  ],
+  "blocks": [
+    {
+      "block_id": "TYPE_040",
+      "column": "left",
+      "component_id": "CMP_TYPE_CONCEPT_BOX",
+      "variant": "basic_green",
+      "type_number": "040",
+      "title": "공배수 구하기",
+      "concept_ref": "044쪽 2-5",
+      "special_tag": null,
+      "position_mm": {
+        "x": 15.0,
+        "y": 25.5,
+        "width": 86.0,
+        "height": 39.5
+      },
+      "content": {
+        "summary": "공배수: 두 수의 공통된 배수",
+        "example_title": "12와 9의 공배수 구하기",
+        "lines": [
+          "12의 배수: 12, 24, 36, 48, 60, 72, ...",
+          "9의 배수: 9, 18, 27, 36, 45, 54, 63, 72, ..."
+        ],
+        "highlights": [
+          "36",
+          "72"
+        ],
+        "conclusion": "12와 9의 공배수: 36, 72, ..."
+      }
+    },
+    {
+      "block_id": "PROB_183",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 183,
+      "type_ref": "TYPE_040",
+      "difficulty": "B-",
+      "tags": [],
+      "position_mm": {
+        "x": 11.5,
+        "y": 69.0,
+        "width": 89.5,
+        "height": 47.0
+      },
+      "original_text": "빈칸에 가장 작은 수부터 써넣고, 4와 8의 공배수를 가장 작은 수부터 차례로 3개 쓰시오.",
+      "visual": {
+        "component_id": "CMP_MULTIPLE_TABLE",
+        "rows": [
+          {
+            "header": "4의 배수",
+            "cells": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "..."
+            ]
+          },
+          {
+            "header": "8의 배수",
+            "cells": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "..."
+            ]
+          }
+        ]
+      },
+      "answer_slot": {
+        "type": "table_and_bracket",
+        "bracket_count": 1
+      },
+      "verified_answer": {
+        "table": [
+          [
+            4,
+            8,
+            12,
+            16,
+            20,
+            24
+          ],
+          [
+            8,
+            16,
+            24,
+            32,
+            40,
+            48
+          ]
+        ],
+        "final": "8, 16, 24"
+      }
+    },
+    {
+      "block_id": "PROB_184",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 184,
+      "type_ref": "TYPE_040",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "position_mm": {
+        "x": 11.5,
+        "y": 152.0,
+        "width": 89.5,
+        "height": 32.0
+      },
+      "original_text": "6과 4의 공배수를 가장 작은 수부터 차례로 3개 쓰시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "12, 24, 36"
+      }
+    },
+    {
+      "block_id": "PROB_185",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 185,
+      "type_ref": "TYPE_040",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 11.5,
+        "y": 216.0,
+        "width": 89.5,
+        "height": 32.0
+      },
+      "original_text": "30부터 80까지의 수 중에서 6과 8의 공배수는 모두 몇 개인지 구하시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "2개",
+        "values": [
+          48,
+          72
+        ]
+      }
+    },
+    {
+      "block_id": "PROB_186",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 186,
+      "type_ref": "TYPE_040",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 107.5,
+        "y": 25.5,
+        "width": 89.5,
+        "height": 32.0
+      },
+      "original_text": "16과 24의 공배수 중에서 100보다 작은 수를 모두 구하시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "48, 96"
+      }
+    },
+    {
+      "block_id": "PROB_187",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 187,
+      "type_ref": "TYPE_040",
+      "difficulty": "B+",
+      "tags": [],
+      "position_mm": {
+        "x": 107.5,
+        "y": 87.5,
+        "width": 89.5,
+        "height": 32.0
+      },
+      "original_text": "30과 18의 공배수 중에서 가장 작은 세 자리 수를 구하시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "180"
+      }
+    },
+    {
+      "block_id": "TYPE_041",
+      "column": "right",
+      "component_id": "CMP_TYPE_CONCEPT_BOX",
+      "variant": "basic_green",
+      "type_number": "041",
+      "title": "최소공배수 구하기 ; 공배수 이용",
+      "concept_ref": "044쪽 2-5",
+      "special_tag": null,
+      "position_mm": {
+        "x": 111.0,
+        "y": 149.5,
+        "width": 86.0,
+        "height": 45.0
+      },
+      "content": {
+        "summary": "최소공배수: 두 수의 공배수 중에서 가장 작은 수",
+        "example_title": "36과 24의 공배수와 최소공배수 구하기",
+        "lines": [
+          "36의 배수: 36, 72, 108, 144, 180, ...",
+          "24의 배수: 24, 48, 72, 96, 120, 144, ..."
+        ],
+        "highlights": [
+          "72",
+          "144"
+        ],
+        "conclusion": "36과 24의 공배수: 72, 144, ... / 36과 24의 최소공배수: 72"
+      }
+    },
+    {
+      "block_id": "PROB_188",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 188,
+      "type_ref": "TYPE_041",
+      "difficulty": "B-",
+      "tags": [
+        "대표 문제"
+      ],
+      "position_mm": {
+        "x": 107.5,
+        "y": 198.5,
+        "width": 89.5,
+        "height": 50.0
+      },
+      "original_text": "두 수의 공배수를 가장 작은 수부터 차례로 3개 쓰고, 최소공배수를 구하시오.",
+      "visual": {
+        "component_id": "CMP_NUMBER_CARD",
+        "style": "green_dashed",
+        "items": [
+          "10",
+          "15"
+        ]
+      },
+      "answer_slot": {
+        "type": "labeled_two_line",
+        "labels": [
+          "공배수",
+          "최소공배수"
+        ]
+      },
+      "verified_answer": {
+        "공배수": "30, 60, 90",
+        "최소공배수": "30"
+      }
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+{
+  "page_id": "PAGE_050",
+  "page_number": 50,
+  "side": "verso",
+  "unit_id": "UNIT_002",
+  "stage_id": "STAGE_B2",
+  "page_type": "type_practice_two_column",
+  "dimensions_mm": {
+    "width": 217.77,
+    "height": 296.69
+  },
+  "frame": {
+    "component_id": "CMP_PAGE_FRAME_VERSO",
+    "stage_header": {
+      "badge": "B",
+      "title": "유형 뽀개기 [2]"
+    },
+    "footer_page_number": "050",
+    "column_divider_x_mm": 115.0
+  },
+  "columns": {
+    "left": [
+      "PROB_189",
+      "PROB_190",
+      "TYPE_042",
+      "PROB_191"
+    ],
+    "right": [
+      "PROB_192",
+      "PROB_193",
+      "PROB_194"
+    ]
+  },
+  "reading_order": [
+    "PROB_189",
+    "PROB_190",
+    "TYPE_042",
+    "PROB_191",
+    "PROB_192",
+    "PROB_193",
+    "PROB_194"
+  ],
+  "blocks": [
+    {
+      "block_id": "PROB_189",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 189,
+      "type_ref": "TYPE_041",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 20.5,
+        "y": 25.5,
+        "width": 89.5,
+        "height": 26.0
+      },
+      "original_text": "9와 15의 공배수 중에서 가장 작은 수를 구하시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "45"
+      }
+    },
+    {
+      "block_id": "PROB_190",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 190,
+      "type_ref": "TYPE_041",
+      "difficulty": "B+",
+      "tags": [],
+      "position_mm": {
+        "x": 20.5,
+        "y": 62.0,
+        "width": 89.5,
+        "height": 72.0
+      },
+      "original_text": "은아는 1부터 50까지의 수를 차례로 말하면서 다음 규칙으로 놀이를 했습니다. 처음으로 손뼉을 치면서 동시에 제자리 뛰기를 해야 하는 수를 구하시오.",
+      "visual": {
+        "component_id": "CMP_RULE_COND_BOX",
+        "label": "규칙",
+        "items": [
+          "8의 배수에서는 말하는 대신 손뼉을 칩니다.",
+          "12의 배수에서는 말하는 대신 제자리 뛰기를 합니다."
+        ]
+      },
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "24"
+      }
+    },
+    {
+      "block_id": "TYPE_042",
+      "column": "left",
+      "component_id": "CMP_TYPE_CONCEPT_BOX",
+      "variant": "basic_green",
+      "type_number": "042",
+      "title": "공배수와 최소공배수의 관계",
+      "concept_ref": "044쪽 2-5",
+      "special_tag": null,
+      "position_mm": {
+        "x": 24.5,
+        "y": 146.5,
+        "width": 86.0,
+        "height": 50.0
+      },
+      "content": {
+        "summary": "두 수의 공배수는 두 수의 최소공배수의 배수와 같습니다.",
+        "example_title": "6과 10의 공배수와 최소공배수의 관계",
+        "lines": [
+          "6과 10의 공배수: 30, 60, 90, ...",
+          "6과 10의 최소공배수인 30의 배수: 30, 60, 90, ..."
+        ],
+        "highlights": [],
+        "conclusion": "6과 10의 공배수는 6과 10의 최소공배수의 배수와 같습니다."
+      }
+    },
+    {
+      "block_id": "PROB_191",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 191,
+      "type_ref": "TYPE_042",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "position_mm": {
+        "x": 20.5,
+        "y": 201.0,
+        "width": 89.5,
+        "height": 56.0
+      },
+      "original_text": "두 수의 공배수와 두 수의 최소공배수의 배수를 가장 작은 수부터 차례로 2개씩 쓰고, 그 관계를 쓰시오.",
+      "visual": {
+        "component_id": "CMP_NUMBER_CARD",
+        "style": "orange_corner",
+        "items": [
+          "50",
+          "75"
+        ]
+      },
+      "answer_slot": {
+        "type": "labeled_two_line",
+        "labels": [
+          "공배수",
+          "최소공배수의 배수"
+        ]
+      },
+      "verified_answer": {
+        "공배수": "150, 300",
+        "최소공배수의 배수": "150, 300",
+        "관계": "두 수의 공배수는 두 수의 최소공배수의 배수와 같습니다."
+      }
+    },
+    {
+      "block_id": "PROB_192",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 192,
+      "type_ref": "TYPE_042",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 116.5,
+        "y": 25.5,
+        "width": 89.5,
+        "height": 46.0
+      },
+      "original_text": "다음 두 수의 최소공배수는 18입니다. 두 수의 공배수 중에서 두 자리 수는 모두 몇 개입니까?",
+      "visual": {
+        "component_id": "CMP_NUMBER_CARD",
+        "style": "gray_round",
+        "items": [
+          "2",
+          "■"
+        ]
+      },
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "5개",
+        "values": [
+          18,
+          36,
+          54,
+          72,
+          90
+        ]
+      }
+    },
+    {
+      "block_id": "PROB_193",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 193,
+      "type_ref": "TYPE_042",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 116.5,
+        "y": 120.5,
+        "width": 89.5,
+        "height": 34.0
+      },
+      "original_text": "어떤 두 수의 최소공배수가 42일 때 두 수의 공배수 중에서 가장 작은 세 자리 수를 구하시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "126"
+      }
+    },
+    {
+      "block_id": "PROB_194",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 194,
+      "type_ref": "TYPE_042",
+      "difficulty": "B+",
+      "tags": [],
+      "position_mm": {
+        "x": 116.5,
+        "y": 201.0,
+        "width": 89.5,
+        "height": 34.0
+      },
+      "original_text": "어떤 두 수의 최소공배수가 28일 때 두 수의 공배수 중에서 네 번째로 작은 수를 구하시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "112"
+      }
+    }
+  ]
+}

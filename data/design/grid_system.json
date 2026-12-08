@@ -1,0 +1,15 @@
+{
+  "unit": "mm",
+  "page_width": 217.77,
+  "page_height": 296.69,
+  "columns": 2,
+  "column_width": 89.5,
+  "column_gap": 6.5,
+  "center_divider_width_pt": 0.6,
+  "problem_vertical_rhythm_mm": {
+    "compact": 32,
+    "medium": 46,
+    "tall_visual": 68,
+    "descriptive_2step": 122
+  }
+}

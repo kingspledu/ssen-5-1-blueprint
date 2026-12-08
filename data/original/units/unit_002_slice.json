@@ -1,0 +1,470 @@
+{
+  "unit_id": "UNIT_002",
+  "unit_title": "2. 약수와 배수",
+  "stage": "B 유형 뽀개기 [2]",
+  "page_range": [
+    49,
+    55
+  ],
+  "types": [
+    {
+      "type_id": "TYPE_040",
+      "type_number": "040",
+      "title": "공배수 구하기",
+      "variant": "basic_green",
+      "special_tag": null,
+      "page_id": "PAGE_049"
+    },
+    {
+      "type_id": "TYPE_041",
+      "type_number": "041",
+      "title": "최소공배수 구하기 ; 공배수 이용",
+      "variant": "basic_green",
+      "special_tag": null,
+      "page_id": "PAGE_049"
+    },
+    {
+      "type_id": "TYPE_042",
+      "type_number": "042",
+      "title": "공배수와 최소공배수의 관계",
+      "variant": "basic_green",
+      "special_tag": null,
+      "page_id": "PAGE_050"
+    },
+    {
+      "type_id": "TYPE_043",
+      "type_number": "043",
+      "title": "최소공배수 구하기 ; 곱셈식 이용",
+      "variant": "basic_green",
+      "special_tag": null,
+      "page_id": "PAGE_051"
+    },
+    {
+      "type_id": "TYPE_044",
+      "type_number": "044",
+      "title": "최소공배수 구하기 ; 나눗셈 이용",
+      "variant": "basic_green",
+      "special_tag": null,
+      "page_id": "PAGE_051"
+    },
+    {
+      "type_id": "TYPE_045",
+      "type_number": "045",
+      "title": "최대공약수의 활용",
+      "variant": "literacy_purple",
+      "special_tag": "문해력",
+      "page_id": "PAGE_052"
+    },
+    {
+      "type_id": "TYPE_046",
+      "type_number": "046",
+      "title": "최소공배수의 활용",
+      "variant": "literacy_purple",
+      "special_tag": "문해력",
+      "page_id": "PAGE_053"
+    },
+    {
+      "type_id": "TYPE_047",
+      "type_number": "047",
+      "title": "어떤 수 구하기 ; 공약수",
+      "variant": "focus_orange",
+      "special_tag": "집중 공략",
+      "page_id": "PAGE_054"
+    },
+    {
+      "type_id": "TYPE_048",
+      "type_number": "048",
+      "title": "어떤 수 구하기 ; 공배수",
+      "variant": "focus_orange",
+      "special_tag": "집중 공략",
+      "page_id": "PAGE_054"
+    },
+    {
+      "type_id": "TYPE_049",
+      "type_number": "049",
+      "title": "어떤 수 구하기 ; 최대공약수, 최소공배수",
+      "variant": "focus_orange",
+      "special_tag": "집중 공략",
+      "page_id": "PAGE_055"
+    }
+  ],
+  "problems": [
+    {
+      "problem_id": "PROB_183",
+      "problem_number": 183,
+      "type_ref": "TYPE_040",
+      "difficulty": "B-",
+      "tags": [],
+      "page_id": "PAGE_049",
+      "answer_slot_type": "table_and_bracket"
+    },
+    {
+      "problem_id": "PROB_184",
+      "problem_number": 184,
+      "type_ref": "TYPE_040",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_049",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_185",
+      "problem_number": 185,
+      "type_ref": "TYPE_040",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_049",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_186",
+      "problem_number": 186,
+      "type_ref": "TYPE_040",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_049",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_187",
+      "problem_number": 187,
+      "type_ref": "TYPE_040",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_049",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_188",
+      "problem_number": 188,
+      "type_ref": "TYPE_041",
+      "difficulty": "B-",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_049",
+      "answer_slot_type": "labeled_two_line"
+    },
+    {
+      "problem_id": "PROB_189",
+      "problem_number": 189,
+      "type_ref": "TYPE_041",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_050",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_190",
+      "problem_number": 190,
+      "type_ref": "TYPE_041",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_050",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_191",
+      "problem_number": 191,
+      "type_ref": "TYPE_042",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_050",
+      "answer_slot_type": "labeled_two_line"
+    },
+    {
+      "problem_id": "PROB_192",
+      "problem_number": 192,
+      "type_ref": "TYPE_042",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_050",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_193",
+      "problem_number": 193,
+      "type_ref": "TYPE_042",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_050",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_194",
+      "problem_number": 194,
+      "type_ref": "TYPE_042",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_050",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_195",
+      "problem_number": 195,
+      "type_ref": "TYPE_043",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_051",
+      "answer_slot_type": "inline_blank"
+    },
+    {
+      "problem_id": "PROB_196",
+      "problem_number": 196,
+      "type_ref": "TYPE_043",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_051",
+      "answer_slot_type": "inline_blank"
+    },
+    {
+      "problem_id": "PROB_197",
+      "problem_number": 197,
+      "type_ref": "TYPE_043",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_051",
+      "answer_slot_type": "bracket_pair"
+    },
+    {
+      "problem_id": "PROB_198",
+      "problem_number": 198,
+      "type_ref": "TYPE_044",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_051",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_199",
+      "problem_number": 199,
+      "type_ref": "TYPE_044",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_051",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_200",
+      "problem_number": 200,
+      "type_ref": "TYPE_044",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_051",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_201",
+      "problem_number": 201,
+      "type_ref": "TYPE_045",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_052",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_202",
+      "problem_number": 202,
+      "type_ref": "TYPE_045",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_052",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_203",
+      "problem_number": 203,
+      "type_ref": "TYPE_045",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_052",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_204",
+      "problem_number": 204,
+      "type_ref": "TYPE_045",
+      "difficulty": "B+",
+      "tags": [
+        "서술형"
+      ],
+      "page_id": "PAGE_052",
+      "answer_slot_type": "stepwise_descriptive"
+    },
+    {
+      "problem_id": "PROB_205",
+      "problem_number": 205,
+      "type_ref": "TYPE_045",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_052",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_206",
+      "problem_number": 206,
+      "type_ref": "TYPE_046",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_053",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_207",
+      "problem_number": 207,
+      "type_ref": "TYPE_046",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_053",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_208",
+      "problem_number": 208,
+      "type_ref": "TYPE_046",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_053",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_209",
+      "problem_number": 209,
+      "type_ref": "TYPE_046",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_053",
+      "answer_slot_type": "labeled_two_line"
+    },
+    {
+      "problem_id": "PROB_210",
+      "problem_number": 210,
+      "type_ref": "TYPE_046",
+      "difficulty": "B+",
+      "tags": [
+        "서술형"
+      ],
+      "page_id": "PAGE_053",
+      "answer_slot_type": "stepwise_descriptive"
+    },
+    {
+      "problem_id": "PROB_211",
+      "problem_number": 211,
+      "type_ref": "TYPE_047",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_054",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_212",
+      "problem_number": 212,
+      "type_ref": "TYPE_047",
+      "difficulty": "B0",
+      "tags": [
+        "서술형"
+      ],
+      "page_id": "PAGE_054",
+      "answer_slot_type": "stepwise_descriptive"
+    },
+    {
+      "problem_id": "PROB_213",
+      "problem_number": 213,
+      "type_ref": "TYPE_047",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_054",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_214",
+      "problem_number": 214,
+      "type_ref": "TYPE_047",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_054",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_215",
+      "problem_number": 215,
+      "type_ref": "TYPE_048",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_054",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_216",
+      "problem_number": 216,
+      "type_ref": "TYPE_048",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_055",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_217",
+      "problem_number": 217,
+      "type_ref": "TYPE_048",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_055",
+      "answer_slot_type": "subquestions_3"
+    },
+    {
+      "problem_id": "PROB_218",
+      "problem_number": 218,
+      "type_ref": "TYPE_048",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_055",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_219",
+      "problem_number": 219,
+      "type_ref": "TYPE_049",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "page_id": "PAGE_055",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_220",
+      "problem_number": 220,
+      "type_ref": "TYPE_049",
+      "difficulty": "B0",
+      "tags": [],
+      "page_id": "PAGE_055",
+      "answer_slot_type": "bracket_single"
+    },
+    {
+      "problem_id": "PROB_221",
+      "problem_number": 221,
+      "type_ref": "TYPE_049",
+      "difficulty": "B+",
+      "tags": [],
+      "page_id": "PAGE_055",
+      "answer_slot_type": "bracket_pair"
+    }
+  ]
+}

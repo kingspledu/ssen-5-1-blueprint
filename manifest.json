@@ -1,0 +1,72 @@
+{
+  "project": "TEXTBOOK BLUEPRINT — 쎈 초등수학 5-1 (49~55쪽)",
+  "version": "2.0-math-slice",
+  "base_url": "https://kingspledu.github.io/ssen-5-1-blueprint/",
+  "entrypoint_html": "index.html",
+  "ai_master_reference": "ai-reference/AI_MASTER_REFERENCE.md",
+  "spec_document": "docs/writing-block-math-v2.md",
+  "resources": {
+    "original_data": [
+      "data/original/original_textbook_master.json",
+      "data/original/book_metadata.json",
+      "data/original/text_index.json",
+      "data/original/units/unit_002_slice.json",
+      "data/original/pages/page_049.json",
+      "data/original/pages/page_050.json",
+      "data/original/pages/page_051.json",
+      "data/original/pages/page_052.json",
+      "data/original/pages/page_053.json",
+      "data/original/pages/page_054.json",
+      "data/original/pages/page_055.json"
+    ],
+    "architecture": [
+      "data/architecture/book_architecture.json",
+      "data/architecture/page_templates.json"
+    ],
+    "design_system": [
+      "data/design/colors.json",
+      "data/design/typography.json",
+      "data/design/grid_system.json",
+      "data/design/design_tokens.json"
+    ],
+    "components": [
+      "data/components/components.json"
+    ],
+    "learning_rules": [
+      "data/learning/math_concept_rules.json",
+      "data/learning/number_constraint_rules.json"
+    ],
+    "schemas": [
+      "data/schemas/original_textbook.schema.json"
+    ],
+    "generated_demo": [
+      "data/generated/new_edition_p49_55.json"
+    ],
+    "assets_original_300dpi": [
+      "assets/original_pages/page_049.jpeg",
+      "assets/original_pages/page_050.jpeg",
+      "assets/original_pages/page_051.jpeg",
+      "assets/original_pages/page_052.jpeg",
+      "assets/original_pages/page_053.jpeg",
+      "assets/original_pages/page_054.jpeg",
+      "assets/original_pages/page_055.jpeg"
+    ],
+    "assets_preview_150dpi": [
+      "assets/preview_pages/page_049.png",
+      "assets/preview_pages/page_050.png",
+      "assets/preview_pages/page_051.png",
+      "assets/preview_pages/page_052.png",
+      "assets/preview_pages/page_053.png",
+      "assets/preview_pages/page_054.png",
+      "assets/preview_pages/page_055.png"
+    ],
+    "scripts": [
+      "scripts/preprocess_pdf.py",
+      "scripts/build_original_json.py",
+      "scripts/build_meta_and_design.py",
+      "scripts/validate_all.py",
+      "scripts/generate_new_edition.py",
+      "scripts/bundle_web_data.py"
+    ]
+  }
+}

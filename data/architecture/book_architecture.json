@@ -1,0 +1,61 @@
+{
+  "book_id": "SSEN_ELEM_MATH_5_1",
+  "title": "쎈 초등수학 5-1",
+  "total_pages_in_pdf": 272,
+  "active_slice": {
+    "unit_id": "UNIT_002",
+    "unit_title": "2. 약수와 배수",
+    "stage_id": "STAGE_B2",
+    "stage_title": "B 유형 뽀개기 [2]",
+    "page_range": [
+      49,
+      55
+    ],
+    "page_count": 7,
+    "type_count": 10,
+    "problem_count": 39
+  },
+  "spread_symmetry": {
+    "verso_even": [
+      "PAGE_050",
+      "PAGE_052",
+      "PAGE_054"
+    ],
+    "recto_odd": [
+      "PAGE_049",
+      "PAGE_051",
+      "PAGE_053",
+      "PAGE_055"
+    ]
+  },
+  "pedagogical_progression": [
+    {
+      "phase": "기본 개념·계산",
+      "types": [
+        "TYPE_040",
+        "TYPE_041",
+        "TYPE_042",
+        "TYPE_043",
+        "TYPE_044"
+      ],
+      "badge_variant": "basic_green"
+    },
+    {
+      "phase": "문해력 실생활 활용",
+      "types": [
+        "TYPE_045",
+        "TYPE_046"
+      ],
+      "badge_variant": "literacy_purple"
+    },
+    {
+      "phase": "집중 공략 조건 추론",
+      "types": [
+        "TYPE_047",
+        "TYPE_048",
+        "TYPE_049"
+      ],
+      "badge_variant": "focus_orange"
+    }
+  ]
+}

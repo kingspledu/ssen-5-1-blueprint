@@ -1,0 +1,103 @@
+{
+  "component_count": 12,
+  "components": [
+    {
+      "id": "CMP_PAGE_FRAME_RECTO",
+      "name": "홀수(오른면) 프레임",
+      "fixed": true
+    },
+    {
+      "id": "CMP_PAGE_FRAME_VERSO",
+      "name": "짝수(왼면) 프레임",
+      "fixed": true
+    },
+    {
+      "id": "CMP_TYPE_CONCEPT_BOX",
+      "name": "유형 개념 박스",
+      "variants": [
+        "basic_green",
+        "literacy_purple",
+        "focus_orange"
+      ]
+    },
+    {
+      "id": "CMP_PROBLEM_CARD",
+      "name": "수학 문항 카드",
+      "difficulty_badges": [
+        "B-",
+        "B0",
+        "B+"
+      ],
+      "optional_tags": [
+        "대표 문제",
+        "서술형"
+      ]
+    },
+    {
+      "id": "CMP_LADDER_DIVISION",
+      "name": "연제법(L자 나눗셈) 도식",
+      "highlight_modes": [
+        "none",
+        "gcd",
+        "lcm"
+      ]
+    },
+    {
+      "id": "CMP_NUMBER_CARD",
+      "name": "숫자·수식 카드 박스",
+      "styles": [
+        "green_dashed",
+        "orange_corner",
+        "gray_round",
+        "coral_round"
+      ]
+    },
+    {
+      "id": "CMP_MULTIPLE_TABLE",
+      "name": "배수 채우기 표",
+      "grid": "2x7"
+    },
+    {
+      "id": "CMP_FILL_BLANK_EQ",
+      "name": "빈칸(□) 곱셈식 박스",
+      "blank_symbol": "□"
+    },
+    {
+      "id": "CMP_RULE_COND_BOX",
+      "name": "규칙/조건 박스",
+      "labels": [
+        "규칙",
+        "조건"
+      ]
+    },
+    {
+      "id": "CMP_CHOICE_BOX",
+      "name": "보기/선택 박스",
+      "styles": [
+        "green_pill",
+        "subquestions_with_choice"
+      ]
+    },
+    {
+      "id": "CMP_STEPWISE_WRITING",
+      "name": "서술형 1·2단계 필기란",
+      "default_lines": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "CMP_ANSWER_SLOT",
+      "name": "답란 7종 규격",
+      "types": [
+        "bracket_single",
+        "bracket_pair",
+        "labeled_two_line",
+        "table_and_bracket",
+        "inline_blank",
+        "subquestions_3",
+        "stepwise_descriptive"
+      ]
+    }
+  ]
+}

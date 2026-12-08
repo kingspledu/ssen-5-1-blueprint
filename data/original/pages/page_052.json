@@ -1,0 +1,201 @@
+{
+  "page_id": "PAGE_052",
+  "page_number": 52,
+  "side": "verso",
+  "unit_id": "UNIT_002",
+  "stage_id": "STAGE_B2",
+  "page_type": "type_practice_two_column",
+  "dimensions_mm": {
+    "width": 217.77,
+    "height": 296.69
+  },
+  "frame": {
+    "component_id": "CMP_PAGE_FRAME_VERSO",
+    "stage_header": {
+      "badge": "B",
+      "title": "유형 뽀개기 [2]"
+    },
+    "footer_page_number": "052",
+    "column_divider_x_mm": 115.0
+  },
+  "columns": {
+    "left": [
+      "TYPE_045",
+      "PROB_201",
+      "PROB_202",
+      "PROB_203"
+    ],
+    "right": [
+      "PROB_204",
+      "PROB_205"
+    ]
+  },
+  "reading_order": [
+    "TYPE_045",
+    "PROB_201",
+    "PROB_202",
+    "PROB_203",
+    "PROB_204",
+    "PROB_205"
+  ],
+  "blocks": [
+    {
+      "block_id": "TYPE_045",
+      "column": "left",
+      "component_id": "CMP_TYPE_CONCEPT_BOX",
+      "variant": "literacy_purple",
+      "type_number": "045",
+      "title": "최대공약수의 활용",
+      "concept_ref": "043쪽 2-4",
+      "special_tag": "문해력",
+      "position_mm": {
+        "x": 27.5,
+        "y": 26.0,
+        "width": 85.5,
+        "height": 48.0
+      },
+      "content": {
+        "example_box": "빵 20개와 과자 16개를 최대한 많은 친구들에게 남김없이 똑같이 나누어 주려고 합니다. 최대 몇 명에게 나누어 줄 수 있습니까?",
+        "annotation": "↳ 20과 16의 최대공약수",
+        "conclusion": "20과 16의 최대공약수는 4이므로 빵과 과자를 최대 4명에게 나누어 줄 수 있습니다."
+      }
+    },
+    {
+      "block_id": "PROB_201",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 201,
+      "type_ref": "TYPE_045",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "position_mm": {
+        "x": 24.0,
+        "y": 79.0,
+        "width": 89.0,
+        "height": 36.0
+      },
+      "original_text": "연필 36자루와 공책 40권을 최대한 많은 학생들에게 남김없이 똑같이 나누어 주려고 합니다. 최대 몇 명에게 나누어 줄 수 있습니까?",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "4명"
+      }
+    },
+    {
+      "block_id": "PROB_202",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 202,
+      "type_ref": "TYPE_045",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 24.0,
+        "y": 142.0,
+        "width": 89.0,
+        "height": 44.0
+      },
+      "original_text": "길이가 각각 50 cm, 30 cm인 두 철사를 똑같은 길이로 남김없이 자르려고 합니다. 한 도막의 길이를 최대한 길게 자르면 자른 철사의 한 도막의 길이는 몇 cm가 되는지 구하시오.",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "10 cm"
+      }
+    },
+    {
+      "block_id": "PROB_203",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 203,
+      "type_ref": "TYPE_045",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 24.0,
+        "y": 215.0,
+        "width": 89.0,
+        "height": 44.0
+      },
+      "original_text": "가로가 64 cm, 세로가 56 cm인 직사각형 모양의 종이를 크기가 같은 정사각형 모양으로 남는 부분 없이 자르려고 합니다. 자를 수 있는 가장 큰 정사각형의 한 변의 길이는 몇 cm입니까?",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "8 cm"
+      }
+    },
+    {
+      "block_id": "PROB_204",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 204,
+      "type_ref": "TYPE_045",
+      "difficulty": "B+",
+      "tags": [
+        "서술형"
+      ],
+      "position_mm": {
+        "x": 119.5,
+        "y": 25.5,
+        "width": 89.5,
+        "height": 122.0
+      },
+      "original_text": "과일 가게에서 사과 24개와 배 36개를 최대한 많은 봉지에 남김없이 똑같이 나누어 담으려고 합니다. 봉지 한 개에 5000원씩 받고 판다면 판매 금액은 모두 얼마인지 풀이 과정을 쓰고, 답을 구하시오.",
+      "visual": {
+        "component_id": "CMP_STEPWISE_WRITING",
+        "steps": [
+          {
+            "step": "1단계",
+            "prompt": "나누어 담을 봉지 수 구하기",
+            "lines": 3
+          },
+          {
+            "step": "2단계",
+            "prompt": "판매 금액 구하기",
+            "lines": 2
+          }
+        ]
+      },
+      "answer_slot": {
+        "type": "stepwise_descriptive"
+      },
+      "verified_answer": {
+        "step1": "24와 36의 최대공약수는 12이므로 12봉지",
+        "step2": "5000 × 12 = 60000원",
+        "final": "60000원"
+      }
+    },
+    {
+      "block_id": "PROB_205",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 205,
+      "type_ref": "TYPE_045",
+      "difficulty": "B+",
+      "tags": [],
+      "position_mm": {
+        "x": 119.5,
+        "y": 186.5,
+        "width": 89.5,
+        "height": 58.0
+      },
+      "original_text": "가로가 52 m, 세로가 40 m인 직사각형 모양의 목장이 있습니다. 목장의 가장자리를 따라 일정한 간격으로 말뚝을 박아 울타리를 설치하려고 합니다. 네 모퉁이에는 반드시 말뚝을 박아야 하고, 말뚝은 가장 적게 사용하려고 할 때 울타리를 설치하는 데 필요한 말뚝은 모두 몇 개입니까?",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "46개",
+        "interval_m": 4,
+        "perimeter_m": 184
+      }
+    }
+  ]
+}

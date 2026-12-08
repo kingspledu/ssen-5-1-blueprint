@@ -1,0 +1,153 @@
+{
+  "book_id": "SSEN_ELEM_MATH_5_1",
+  "book_title": "쎈 초등수학 5-1",
+  "publisher": "좋은책신사고",
+  "subject": "초등학교 수학 5학년 1학기",
+  "source": {
+    "file_name": "쎈 초등수학 5-1 (1).pdf",
+    "total_pages_in_pdf": 272,
+    "slice_mode": true,
+    "slice_page_range": [
+      49,
+      55
+    ],
+    "slice_page_count": 7,
+    "pdf_type": "scanned_image_only",
+    "dpi": 300,
+    "producer": "Created By SAMSUNG MFP (PDF - 300X300 dpi)",
+    "page_width_mm": 217.77,
+    "page_height_mm": 296.69,
+    "embedded_text_count": 0,
+    "embedded_font_count": 0
+  },
+  "slice_unit": {
+    "unit_id": "UNIT_002",
+    "unit_number": 2,
+    "unit_title": "약수와 배수",
+    "stage": "B단계 유형 뽀개기 [2]",
+    "type_range": [
+      "TYPE_040",
+      "TYPE_049"
+    ],
+    "problem_range": [
+      183,
+      221
+    ],
+    "problem_count": 39
+  },
+  "sampled_colors": {
+    "type_badge_green_p49": "#88B886",
+    "type_header_bg_p49": "#E8E8E9",
+    "unit_tab_green_p49": "#DFED9C",
+    "type_badge_purple_p52": "#CBA3B9",
+    "type_badge_orange_p54": "#E8B2A4",
+    "table_header_blue_p49": "#B2D5F6"
+  },
+  "pages": [
+    {
+      "page_id": "PAGE_049",
+      "page_number": 49,
+      "side": "recto",
+      "width_pt": 617.3,
+      "height_pt": 841.0,
+      "width_mm": 217.77,
+      "height_mm": 296.69,
+      "scan_width_px": 2572,
+      "scan_height_px": 3504,
+      "px_per_mm_x": 11.811,
+      "px_per_mm_y": 11.81,
+      "raw_asset": "assets/original_pages/page_049.jpeg",
+      "preview_asset": "assets/preview_pages/page_049.png"
+    },
+    {
+      "page_id": "PAGE_050",
+      "page_number": 50,
+      "side": "verso",
+      "width_pt": 617.3,
+      "height_pt": 841.0,
+      "width_mm": 217.77,
+      "height_mm": 296.69,
+      "scan_width_px": 2572,
+      "scan_height_px": 3504,
+      "px_per_mm_x": 11.811,
+      "px_per_mm_y": 11.81,
+      "raw_asset": "assets/original_pages/page_050.jpeg",
+      "preview_asset": "assets/preview_pages/page_050.png"
+    },
+    {
+      "page_id": "PAGE_051",
+      "page_number": 51,
+      "side": "recto",
+      "width_pt": 617.3,
+      "height_pt": 841.0,
+      "width_mm": 217.77,
+      "height_mm": 296.69,
+      "scan_width_px": 2572,
+      "scan_height_px": 3504,
+      "px_per_mm_x": 11.811,
+      "px_per_mm_y": 11.81,
+      "raw_asset": "assets/original_pages/page_051.jpeg",
+      "preview_asset": "assets/preview_pages/page_051.png"
+    },
+    {
+      "page_id": "PAGE_052",
+      "page_number": 52,
+      "side": "verso",
+      "width_pt": 617.3,
+      "height_pt": 841.0,
+      "width_mm": 217.77,
+      "height_mm": 296.69,
+      "scan_width_px": 2572,
+      "scan_height_px": 3504,
+      "px_per_mm_x": 11.811,
+      "px_per_mm_y": 11.81,
+      "raw_asset": "assets/original_pages/page_052.jpeg",
+      "preview_asset": "assets/preview_pages/page_052.png"
+    },
+    {
+      "page_id": "PAGE_053",
+      "page_number": 53,
+      "side": "recto",
+      "width_pt": 617.3,
+      "height_pt": 841.0,
+      "width_mm": 217.77,
+      "height_mm": 296.69,
+      "scan_width_px": 2572,
+      "scan_height_px": 3504,
+      "px_per_mm_x": 11.811,
+      "px_per_mm_y": 11.81,
+      "raw_asset": "assets/original_pages/page_053.jpeg",
+      "preview_asset": "assets/preview_pages/page_053.png"
+    },
+    {
+      "page_id": "PAGE_054",
+      "page_number": 54,
+      "side": "verso",
+      "width_pt": 617.3,
+      "height_pt": 841.0,
+      "width_mm": 217.77,
+      "height_mm": 296.69,
+      "scan_width_px": 2572,
+      "scan_height_px": 3504,
+      "px_per_mm_x": 11.811,
+      "px_per_mm_y": 11.81,
+      "raw_asset": "assets/original_pages/page_054.jpeg",
+      "preview_asset": "assets/preview_pages/page_054.png"
+    },
+    {
+      "page_id": "PAGE_055",
+      "page_number": 55,
+      "side": "recto",
+      "width_pt": 617.3,
+      "height_pt": 841.0,
+      "width_mm": 217.77,
+      "height_mm": 296.69,
+      "scan_width_px": 2572,
+      "scan_height_px": 3504,
+      "px_per_mm_x": 11.811,
+      "px_per_mm_y": 11.81,
+      "raw_asset": "assets/original_pages/page_055.jpeg",
+      "preview_asset": "assets/preview_pages/page_055.png"
+    }
+  ]
+}

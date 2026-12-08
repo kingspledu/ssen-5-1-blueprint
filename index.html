@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TEXTBOOK BLUEPRINT — 쎈 초등수학 5-1 (49~55쪽)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --panel: #ffffff;
+      --border: #dfe4ea;
+      --ink: #1e242b;
+      --muted: #5c6773;
+      --accent: #2f7d4a;
+      --green: #4e9a47;
+      --purple: #8e5278;
+      --orange: #d86a43;
+      --b-minus: #4ea9d1;
+      --b-zero: #7b8c68;
+      --b-plus: #c95275;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: 'Noto Sans KR', sans-serif; background: var(--bg); color: var(--ink); }
+    header.topbar {
+      background: #18212b; color: #fff; padding: 14px 24px;
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      position: sticky; top: 0; z-index: 20; flex-wrap: wrap;
+    }
+    .brand h1 { margin: 0; font-size: 16px; letter-spacing: 0.4px; }
+    .brand p { margin: 2px 0 0; font-size: 12px; color: #9fb0c2; }
+    nav.tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+    nav.tabs button {
+      background: #273444; color: #dbe4ee; border: 1px solid #38495e;
+      padding: 7px 13px; border-radius: 7px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    nav.tabs button.active { background: var(--green); border-color: var(--green); color: #fff; }
+    main { max-width: 1440px; margin: 20px auto; padding: 0 20px 48px; }
+    .section { display: none; }
+    .section.active { display: block; }
+    .card {
+      background: var(--panel); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 18px; box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .kpi { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .kpi .label { font-size: 12px; color: var(--muted); }
+    .kpi .val { font-size: 22px; font-weight: 800; margin-top: 4px; color: #18212b; }
+
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; }
+    select, input[type="text"], button.btn {
+      padding: 7px 12px; border-radius: 7px; border: 1px solid #cbd5e1; font-size: 13px; background: #fff;
+    }
+    button.btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); cursor: pointer; font-weight: 600; }
+    button.btn:hover { opacity: 0.92; cursor: pointer; }
+
+    .blueprint-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 18px; align-items: start; }
+    .scan-stage { position: relative; border: 1px solid #cbd5e1; background: #fff; overflow: hidden; border-radius: 8px; }
+    .scan-stage img { display: block; width: 100%; height: auto; }
+    .overlay-box {
+      position: absolute; border: 2px solid rgba(78, 154, 71, 0.85);
+      background: rgba(78, 154, 71, 0.08); cursor: pointer; transition: 0.15s;
+    }
+    .overlay-box.type-box { border-color: rgba(216, 106, 67, 0.9); background: rgba(216, 106, 67, 0.1); }
+    .overlay-box:hover, .overlay-box.selected { background: rgba(47, 125, 74, 0.22); z-index: 5; }
+    .overlay-tag {
+      position: absolute; top: -1px; left: -1px; font-size: 10px; font-weight: 700;
+      padding: 1px 5px; background: #18212b; color: #fff; border-radius: 0 0 4px 0;
+    }
+
+    .diff-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+    .sheet-wrap { overflow-x: auto; }
+    .ssen-page {
+      width: 660px; min-height: 900px; background: #fff; border: 1px solid #cbd5e1;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.08); padding: 26px 34px 28px; position: relative;
+      font-family: 'Noto Serif KR', serif; color: #222;
+    }
+    .ssen-top-ref { text-align: right; font-family: 'Noto Sans KR', sans-serif; font-size: 10px; color: #555; margin-bottom: 10px; }
+    .ssen-verso-head { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; font-family: 'Noto Sans KR', sans-serif; }
+    .ssen-b-emblem {
+      background: linear-gradient(135deg, #b8dc4c, #68a832); color: #fff; font-weight: 900;
+      font-size: 20px; width: 30px; height: 30px; border-radius: 6px; display: inline-flex;
+      align-items: center; justify-content: center; box-shadow: 2px 2px 0 #4d7d24;
+    }
+    .ssen-unit-tab {
+      position: absolute; right: 0; top: 140px; background: #c8de6a; color: #2b4e1a;
+      padding: 8px 6px; border-radius: 10px 0 0 10px; font-family: 'Noto Sans KR', sans-serif;
+      font-weight: 800; font-size: 13px; text-align: center; line-height: 1.2;
+    }
+    .ssen-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; position: relative; min-height: 790px; }
+    .ssen-cols::after {
+      content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: #b4b4b4;
+    }
+    .ssen-footer {
+      display: flex; justify-content: space-between; align-items: center; margin-top: 16px;
+      font-family: 'Noto Sans KR', sans-serif; font-size: 11px; color: #444;
+    }
+    .ssen-footer .pnum { font-size: 14px; font-weight: 800; color: #222; }
+
+    .type-card {
+      border: 1px solid #999; border-radius: 8px; overflow: hidden; margin-bottom: 16px;
+      font-family: 'Noto Sans KR', sans-serif; font-size: 11px;
+    }
+    .type-head { display: flex; align-items: center; justify-content: space-between; background: #e6e6e7; padding-right: 8px; }
+    .type-badge { color: #fff; font-weight: 800; padding: 4px 9px; font-size: 11.5px; border-radius: 6px 0 6px 0; }
+    .type-badge.basic_green { background: var(--green); }
+    .type-badge.literacy_purple { background: var(--purple); }
+    .type-badge.focus_orange { background: var(--orange); }
+    .type-title { font-weight: 700; font-size: 11.5px; margin-left: 7px; flex: 1; }
+    .type-ref { font-size: 9.5px; color: #555; }
+    .type-body { padding: 8px 10px; line-height: 1.55; }
+
+    .prob-card { margin-bottom: 18px; position: relative; }
+    .prob-card.regenerated { background: #f2fbf5; border-left: 3px solid var(--green); padding-left: 7px; border-radius: 4px; }
+    .prob-head { display: flex; align-items: center; gap: 5px; margin-bottom: 4px; font-family: 'Noto Sans KR', sans-serif; }
+    .diff-badge { font-size: 9.5px; font-weight: 800; color: #fff; padding: 1px 5px; border-radius: 99px; }
+    .diff-badge.B- { background: var(--b-minus); }
+    .diff-badge.B0 { background: var(--b-zero); }
+    .diff-badge.B\+ { background: var(--b-plus); }
+    .prob-num { font-size: 16px; font-weight: 800; color: #1f5c3a; }
+    .tag-rep { background: #e57a3b; color: #fff; font-size: 9.5px; font-weight: 700; padding: 1px 5px; border-radius: 4px; }
+    .tag-desc { color: #5c4b99; font-size: 10.5px; font-weight: 700; border-bottom: 1px dashed #5c4b99; }
+    .prob-stem { font-size: 12px; line-height: 1.62; margin-bottom: 8px; }
+    .ans-bracket { text-align: right; font-size: 12px; color: #333; margin-top: 6px; letter-spacing: 0.5px; }
+    .ans-val { color: #c83e6b; font-weight: 700; font-family: 'Noto Sans KR', sans-serif; }
+
+    .math-table { width: 100%; border-collapse: collapse; font-family: 'Noto Sans KR', sans-serif; font-size: 11px; margin: 6px 0; }
+    .math-table td { border: 1px solid #999; text-align: center; height: 22px; min-width: 24px; }
+    .math-table td.hdr { background: #b2d5f6; font-weight: 700; width: 62px; }
+    .num-card {
+      margin: 6px auto; padding: 6px 14px; border-radius: 8px; text-align: center;
+      font-weight: 700; font-size: 12px; width: fit-content; min-width: 110px;
+    }
+    .num-card.green_dashed { background: #bfe5c8; border: 1.5px dashed #5aa66c; }
+    .num-card.orange_corner { border: 1.5px solid #f29c38; background: #fffdf9; }
+    .num-card.gray_round { border: 1px solid #aaa; background: #fafafa; }
+    .num-card.coral_round { border: 1.5px solid #e8a298; background: #fff9f8; }
+    .rule-box { border: 1px solid #999; border-radius: 6px; padding: 8px 10px; margin: 6px 0; font-size: 11px; position: relative; }
+    .rule-pill { display: inline-block; background: #777; color: #fff; font-family: 'Noto Sans KR', sans-serif; font-size: 9.5px; padding: 1px 7px; border-radius: 99px; margin-bottom: 4px; }
+    .ladder-box { font-family: 'Noto Sans KR', sans-serif; font-size: 12px; margin: 6px auto; width: fit-content; }
+    .ladder-row { display: flex; align-items: center; gap: 6px; }
+    .ladder-div { width: 22px; text-align: right; font-weight: 700; color: #c83e6b; }
+    .ladder-vals { border-left: 1.5px solid #444; border-bottom: 1.5px solid #444; padding: 2px 10px; border-radius: 0 0 0 6px; letter-spacing: 8px; }
+    .ladder-q { padding-left: 30px; letter-spacing: 8px; font-weight: 700; margin-top: 2px; }
+    .step-writing { margin-top: 8px; font-family: 'Noto Sans KR', sans-serif; font-size: 10.5px; }
+    .step-badge { background: #e9d99b; padding: 1px 6px; border-radius: 4px; font-weight: 700; margin-right: 5px; }
+    .write-line { border-bottom: 1px solid #bbb; height: 22px; }
+
+    .swatch-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+    .swatch { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; font-size: 12px; }
+    .swatch-color { height: 42px; }
+    .swatch-info { padding: 8px; }
+
+    .res-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+    .res-group { border: 1px solid var(--border); border-radius: 10px; padding: 14px; background: #fafcff; }
+    .res-group h4 { margin: 0 0 8px; font-size: 13px; color: #18212b; text-transform: uppercase; letter-spacing: 0.4px; }
+    .res-group ul { margin: 0; padding-left: 18px; font-size: 12.5px; line-height: 1.8; }
+    .res-group a { color: #1f5c3a; text-decoration: none; font-weight: 500; }
+    .res-group a:hover { text-decoration: underline; }
+
+    pre.json-view {
+      background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px;
+      font-size: 12px; overflow: auto; max-height: 540px; line-height: 1.5;
+    }
+
+    @media print {
+      header.topbar, .controls, .no-print { display: none !important; }
+      body { background: #fff; }
+      .diff-layout { display: block; }
+      .ssen-page { box-shadow: none; border: none; width: 217.77mm; min-height: 296.69mm; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <h1>TEXTBOOK BLUEPRINT — 쎈 초등수학 5-1 (49~55쪽)</h1>
+      <p>2단원 약수와 배수 · B단계 유형 뽀개기 [2] · 스캔 PDF 역설계 &amp; 동일 판본 재현 공개 시스템</p>
+    </div>
+    <nav class="tabs">
+      <button class="active" data-tab="tab-blueprint">1. Blueprint &amp; Overlay</button>
+      <button data-tab="tab-preview">2. Live Renderer &amp; Diff</button>
+      <button data-tab="tab-json">3. Original &amp; JSON</button>
+      <button data-tab="tab-design">4. Design &amp; Components</button>
+      <button data-tab="tab-resources">5. All Resources &amp; AI Repro</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tab-blueprint" class="section active">
+      <div class="kpi-grid" id="kpi-grid"></div>
+      <div class="card">
+        <div class="controls">
+          <label><strong>페이지 선택:</strong>
+            <select id="bp-page-select"></select>
+          </label>
+          <label><input type="checkbox" id="bp-show-boxes" checked /> 블록 좌표 오버레이 표시</label>
+        </div>
+        <div class="blueprint-grid">
+          <div class="scan-stage" id="bp-stage"></div>
+          <div>
+            <h3 style="margin-top:0">선택 블록 상세 명세</h3>
+            <pre class="json-view" id="bp-block-detail">오버레이 블록을 클릭하면 구조화 JSON을 확인할 수 있습니다.</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-preview" class="section">
+      <div class="card">
+        <div class="controls">
+          <label><strong>페이지:</strong>
+            <select id="pv-page-select"></select>
+          </label>
+          <label><strong>판본 모드:</strong>
+            <select id="pv-edition-select">
+              <option value="original">원본 복원 (Original JSON)</option>
+              <option value="generated">AI 신규 판본 (수학 검산 완료)</option>
+            </select>
+          </label>
+          <label><input type="checkbox" id="pv-show-answers" checked /> Python 검증 정답 표시</label>
+          <button class="btn primary" onclick="window.print()">현재 페이지 PDF 인쇄</button>
+        </div>
+        <div class="diff-layout">
+          <div class="no-print">
+            <h4 style="margin:0 0 8px">원본 PDF 스캔 (300 DPI)</h4>
+            <div class="scan-stage"><img id="pv-orig-img" alt="Original scan" /></div>
+          </div>
+          <div class="sheet-wrap">
+            <h4 class="no-print" style="margin:0 0 8px">동일 판본 HTML/CSS 렌더링 결과 (217.8×296.7mm 비율)</h4>
+            <div id="pv-rendered-page"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tab-json" class="section">
+      <div class="card">
+        <div class="controls">
+          <input type="text" id="json-search" placeholder="키워드 검색 (예: 공배수, 서술형, 188, 연제법...)" style="min-width:300px" />
+          <button class="btn primary" id="btn-download-master">통합 Master JSON 다운로드</button>
+          <button class="btn" id="btn-download-generated">신규 판본 JSON 다운로드</button>
+        </div>
+        <div id="search-results" style="margin-bottom:14px"></div>
+        <pre class="json-view" id="raw-json-view"></pre>
+      </div>
+    </section>
+
+    <section id="tab-design" class="section">
+      <div class="card">
+        <h3 style="margin-top:0">실측 컬러 팔레트 (Design Tokens)</h3>
+        <div class="swatch-grid" id="swatch-grid"></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0">초등 수학 전용 컴포넌트 라이브러리 (12종)</h3>
+        <div id="component-list"></div>
+      </div>
+    </section>
+
+    <section id="tab-resources" class="section">
+      <div class="card">
+        <h3 style="margin-top:0">AI 독립 재현용 전체 공개 리소스 디렉터리</h3>
+        <p style="font-size:13px;color:var(--muted);margin-top:0">
+          외부 AI 에이전트는 <a href="./manifest.json" target="_blank"><code>manifest.json</code></a>과
+          <a href="./ai-reference/AI_MASTER_REFERENCE.md" target="_blank"><code>ai-reference/AI_MASTER_REFERENCE.md</code></a>,
+          <a href="./docs/writing-block-math-v2.md" target="_blank"><code>docs/writing-block-math-v2.md</code></a>를 참조해 원본 PDF 없이도 동일한 판본을 재현할 수 있습니다.
+        </p>
+        <div class="res-grid" id="resource-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./blueprint_bundle.js"></script>
+  <script>
+    const D = window.BLUEPRINT_DATA;
+    const PAGES = D.original.pages;
+
+    document.querySelectorAll('nav.tabs button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('nav.tabs button').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    const kpis = [
+      { label: '대상 범위 (Slice)', val: '49~55쪽 (7쪽)' },
+      { label: '유형 개념 박스', val: `${D.original.stats.type_count}개 (040~049)` },
+      { label: '추출·검산 문항', val: `${D.original.stats.problem_count}문항 (183~221)` },
+      { label: '수학 자동 검증', val: '39 / 39 통과' },
+      { label: '전용 컴포넌트', val: `${D.components.component_count}종` },
+    ];
+    document.getElementById('kpi-grid').innerHTML = kpis.map(k =>
+      `<div class="kpi"><div class="label">${k.label}</div><div class="val">${k.val}</div></div>`
+    ).join('');
+
+    ['bp-page-select', 'pv-page-select'].forEach(id => {
+      const sel = document.getElementById(id);
+      PAGES.forEach((p, idx) => {
+        const opt = document.createElement('option');
+        opt.value = idx;
+        opt.textContent = `${p.page_number}쪽 (${p.side === 'recto' ? '홀수/우' : '짝수/좌'}) — 블록 ${p.blocks.length}개`;
+        sel.appendChild(opt);
+      });
+    });
+
+    function renderBlueprint() {
+      const idx = Number(document.getElementById('bp-page-select').value);
+      const showBoxes = document.getElementById('bp-show-boxes').checked;
+      const page = PAGES[idx];
+      const stage = document.getElementById('bp-stage');
+      const imgPath = `./assets/preview_pages/page_${String(page.page_number).padStart(3, '0')}.png`;
+      let html = `<img src="${imgPath}" alt="${page.page_id}" />`;
+      if (showBoxes) {
+        page.blocks.forEach(b => {
+          const left = (b.position_mm.x / page.dimensions_mm.width) * 100;
+          const top = (b.position_mm.y / page.dimensions_mm.height) * 100;
+          const width = (b.position_mm.width / page.dimensions_mm.width) * 100;
+          const height = (b.position_mm.height / page.dimensions_mm.height) * 100;
+          const isType = b.component_id === 'CMP_TYPE_CONCEPT_BOX';
+          html += `<div class="overlay-box ${isType ? 'type-box' : ''}" data-bid="${b.block_id}"
+            style="left:${left}%;top:${top}%;width:${width}%;height:${height}%">
+            <span class="overlay-tag">${b.block_id}</span>
+          </div>`;
+        });
+      }
+      stage.innerHTML = html;
+      stage.querySelectorAll('.overlay-box').forEach(el => {
+        el.addEventListener('click', () => {
+          stage.querySelectorAll('.overlay-box').forEach(x => x.classList.remove('selected'));
+          el.classList.add('selected');
+          const blk = page.blocks.find(b => b.block_id === el.dataset.bid);
+          document.getElementById('bp-block-detail').textContent = JSON.stringify(blk, null, 2);
+        });
+      });
+    }
+    document.getElementById('bp-page-select').addEventListener('change', renderBlueprint);
+    document.getElementById('bp-show-boxes').addEventListener('change', renderBlueprint);
+
+    function renderVisual(v) {
+      if (!v) return '';
+      if (v.component_id === 'CMP_MULTIPLE_TABLE') {
+        return `<table class="math-table">${v.rows.map(r =>
+          `<tr><td class="hdr">${r.header}</td>${r.cells.map(c => `<td>${c}</td>`).join('')}</tr>`
+        ).join('')}</table>`;
+      }
+      if (v.component_id === 'CMP_NUMBER_CARD') {
+        return `<div class="num-card ${v.style || 'gray_round'}">${v.items.join(' &nbsp;&nbsp; ')}</div>`;
+      }
+      if (v.component_id === 'CMP_RULE_COND_BOX') {
+        return `<div class="rule-box"><div class="rule-pill">${v.label}</div>${v.items.map(i => `<div>• ${i}</div>`).join('')}</div>`;
+      }
+      if (v.component_id === 'CMP_FILL_BLANK_EQ') {
+        return `<div class="rule-box" style="font-family:'Noto Sans KR',sans-serif">${v.rows.map(r => `<div>${r}</div>`).join('')}</div>`;
+      }
+      if (v.component_id === 'CMP_LADDER_DIVISION') {
+        return `<div class="num-card ${v.box_style || 'gray_round'}"><div class="ladder-box">
+          ${v.steps.map(s => `<div class="ladder-row"><span class="ladder-div">${s.divisor}</span><span class="ladder-vals">${s.values.join(' ')}</span></div>`).join('')}
+          ${v.final_quotients && v.final_quotients.length ? `<div class="ladder-q">${v.final_quotients.join(' ')}</div>` : ''}
+        </div></div>`;
+      }
+      if (v.component_id === 'CMP_CHOICE_BOX') {
+        if (v.choices) return `<div class="num-card green_dashed">${v.choices.join(' &nbsp; ')}</div>`;
+        if (v.subquestions) {
+          return v.subquestions.map(sq => `<div style="margin:6px 0;font-size:11.5px">${sq.no} ${sq.text}${sq.choice_box ? `<div class="num-card orange_corner">${sq.choice_box}</div>` : '<div class="ans-bracket">[ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ]</div>'}</div>`).join('');
+        }
+      }
+      if (v.component_id === 'CMP_STEPWISE_WRITING') {
+        return `<div class="step-writing">${v.steps.map(s =>
+          `<div style="margin-bottom:8px"><span class="step-badge">${s.step}</span>${s.prompt}${Array(s.lines).fill('<div class="write-line"></div>').join('')}</div>`
+        ).join('')}<div style="text-align:right;margin-top:6px"><span class="step-badge">답</span> ____________</div></div>`;
+      }
+      return '';
+    }
+
+    function renderBlock(b, showAnswers) {
+      if (b.component_id === 'CMP_TYPE_CONCEPT_BOX') {
+        const c = b.content;
+        let body = '';
+        if (c.summary) body += `<div><strong>• ${c.summary}</strong></div>`;
+        if (c.example_box) body += `<div class="rule-box">예 ${c.example_box}<div style="color:#c83e6b;font-size:10px">${c.annotation || ''}</div></div>`;
+        if (c.strategy) body += `<div style="color:#b8451e;margin-top:4px">✔ 공략 방법: ${c.strategy}</div>`;
+        if (c.lines) body += c.lines.map(l => `<div>· ${l}</div>`).join('');
+        if (c.steps) body += c.steps.map(s => `<div style="margin-top:3px">${s}</div>`).join('');
+        if (c.ladder) body += renderVisual(c.ladder);
+        if (c.conclusion) body += `<div style="margin-top:4px;font-weight:700">➜ ${c.conclusion}</div>`;
+        return `<div class="type-card">
+          <div class="type-head">
+            <span class="type-badge ${b.variant}">유형 ${b.type_number}</span>
+            <span class="type-title">${b.title}</span>
+            <span class="type-ref">${b.special_tag ? `[${b.special_tag}] ` : ''}${b.concept_ref}</span>
+          </div>
+          <div class="type-body">${body}</div>
+        </div>`;
+      }
+
+      const tagsHtml = (b.tags || []).map(t =>
+        t === '대표 문제' ? `<span class="tag-rep">대표 문제</span>` : `<span class="tag-desc">✎ ${t}</span>`
+      ).join('');
+      const ansText = showAnswers && b.verified_answer ? `<span class="ans-val">${b.verified_answer.final || JSON.stringify(b.verified_answer)}</span>` : '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;';
+      let slotHtml = '';
+      if (b.answer_slot.type === 'labeled_two_line') {
+        slotHtml = b.answer_slot.labels.map(lb => `<div class="ans-bracket">${lb} [ ${showAnswers && b.verified_answer[lb] ? `<span class="ans-val">${b.verified_answer[lb]}</span>` : '&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'} ]</div>`).join('');
+      } else if (b.answer_slot.type !== 'stepwise_descriptive' && b.answer_slot.type !== 'subquestions_3') {
+        slotHtml = `<div class="ans-bracket">[ ${ansText} ]</div>`;
+      } else if (showAnswers && b.verified_answer) {
+        slotHtml = `<div class="ans-bracket">검산 답: <span class="ans-val">${b.verified_answer.final || JSON.stringify(b.verified_answer)}</span></div>`;
+      }
+
+      return `<div class="prob-card ${b.is_regenerated ? 'regenerated' : ''}">
+        <div class="prob-head">
+          <span class="diff-badge ${b.difficulty}">${b.difficulty}</span>
+          <span class="prob-num">${b.problem_number}</span>
+          ${tagsHtml}
+          ${b.is_regenerated ? '<span style="font-size:9px;color:#2f7d4a;font-weight:700">★ AI 신규 교체</span>' : ''}
+        </div>
+        <div class="prob-stem">${b.original_text}</div>
+        ${renderVisual(b.visual)}
+        ${slotHtml}
+      </div>`;
+    }
+
+    function renderPreview() {
+      const idx = Number(document.getElementById('pv-page-select').value);
+      const ed = document.getElementById('pv-edition-select').value;
+      const showAnswers = document.getElementById('pv-show-answers').checked;
+      const page = (ed === 'original' ? D.original.pages : D.generated.pages)[idx];
+
+      document.getElementById('pv-orig-img').src = `./assets/preview_pages/page_${String(page.page_number).padStart(3, '0')}.png`;
+
+      const byId = Object.fromEntries(page.blocks.map(b => [b.block_id, b]));
+      const leftHtml = page.columns.left.map(id => renderBlock(byId[id], showAnswers)).join('');
+      const rightHtml = page.columns.right.map(id => renderBlock(byId[id], showAnswers)).join('');
+
+      const topChrome = page.side === 'recto'
+        ? `<div class="ssen-top-ref">↩ ${page.frame.top_right_ref}</div><div class="ssen-unit-tab">2<br/><span style="font-size:9px">단원</span></div>`
+        : `<div class="ssen-verso-head"><span class="ssen-b-emblem">B</span><strong>유형 뽀개기 [2]</strong></div>`;
+
+      const footerChrome = page.side === 'recto'
+        ? `<span></span><span>${page.frame.footer_unit_title} &nbsp;<span class="pnum">${page.frame.footer_page_number}</span></span>`
+        : `<span class="pnum">${page.frame.footer_page_number}</span><span></span>`;
+
+      document.getElementById('pv-rendered-page').innerHTML = `
+        <div class="ssen-page">
+          ${topChrome}
+          <div class="ssen-cols">
+            <div>${leftHtml}</div>
+            <div>${rightHtml}</div>
+          </div>
+          <div class="ssen-footer">${footerChrome}</div>
+        </div>
+      `;
+    }
+    ['pv-page-select', 'pv-edition-select', 'pv-show-answers'].forEach(id =>
+      document.getElementById(id).addEventListener('change', renderPreview)
+    );
+
+    function renderSearch() {
+      const q = document.getElementById('json-search').value.trim().toLowerCase();
+      const hits = [];
+      PAGES.forEach(p => p.blocks.forEach(b => {
+        const hay = JSON.stringify(b).toLowerCase();
+        if (!q || hay.includes(q)) hits.push({ page: p.page_number, block: b });
+      }));
+      document.getElementById('search-results').innerHTML = `<strong>검색 결과: ${hits.length}건</strong>`;
+      document.getElementById('raw-json-view').textContent = JSON.stringify(hits.slice(0, 12), null, 2);
+    }
+    document.getElementById('json-search').addEventListener('input', renderSearch);
+
+    function downloadJson(obj, filename) {
+      const blob = new Blob([JSON.stringify(obj, null, 2)], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = filename;
+      a.click();
+    }
+    document.getElementById('btn-download-master').onclick = () => downloadJson(D.original, 'original_textbook_master_p49_55.json');
+    document.getElementById('btn-download-generated').onclick = () => downloadJson(D.generated, 'new_edition_p49_55.json');
+
+    document.getElementById('swatch-grid').innerHTML = Object.entries(D.colors.palette).map(([k, hex]) =>
+      `<div class="swatch"><div class="swatch-color" style="background:${hex}"></div><div class="swatch-info"><strong>${k}</strong><br/><code>${hex}</code></div></div>`
+    ).join('');
+    document.getElementById('component-list').innerHTML = D.components.components.map(c =>
+      `<div style="padding:8px 0;border-bottom:1px solid #eee"><code>${c.id}</code> — <strong>${c.name}</strong> <span style="color:#666;font-size:12px">${JSON.stringify(c)}</span></div>`
+    ).join('');
+
+    // Tab 5: Resource Directory
+    const resEntries = Object.entries(D.manifest.resources);
+    document.getElementById('resource-grid').innerHTML = resEntries.map(([group, files]) =>
+      `<div class="res-group"><h4>${group} (${files.length})</h4><ul>${files.map(f =>
+        `<li><a href="./${f}" target="_blank">${f}</a></li>`
+      ).join('')}</ul></div>`
+    ).join('');
+
+    renderBlueprint();
+    renderPreview();
+    renderSearch();
+  </script>
+</body>
+</html>

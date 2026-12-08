@@ -1,0 +1,20 @@
+{
+  "version": "2.0-ssen-math",
+  "radius_mm": {
+    "type_box": 2.5,
+    "type_badge": 2.0,
+    "number_card": 2.2,
+    "pill_badge": 4.0
+  },
+  "border_pt": {
+    "type_box": 0.75,
+    "number_card": 0.8,
+    "table_cell": 0.5,
+    "writing_line": 0.5
+  },
+  "spacing_mm": {
+    "type_box_padding": 3.5,
+    "problem_header_gap": 2.0,
+    "answer_slot_top_gap": 4.5
+  }
+}

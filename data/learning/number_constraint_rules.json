@@ -1,0 +1,16 @@
+{
+  "curriculum": "2022 개정 초등 5-1 약수와 배수",
+  "global_constraints": {
+    "domain": "positive_integers",
+    "max_input_number": 100,
+    "max_lcm_value": 500,
+    "gcd_must_be_gt_1_for_non_coprime_types": true,
+    "answer_uniqueness": "required"
+  },
+  "type_specific_constraints": {
+    "TYPE_045_gcd_word": "두 수의 최대공약수가 3~15 범위의 자연수여야 함",
+    "TYPE_046_lcm_word": "두 수의 최소공배수가 12~120 범위이며 시각/일수/길이 단위가 현실적이어야 함",
+    "TYPE_047_remainder": "나누는 수(공약수)는 반드시 나머지보다 커야 하며, 조건을 만족하는 해가 1개 또는 명시된 소수 개수로 확정되어야 함",
+    "TYPE_049_gcd_lcm": "A × B = GCD × LCM 성립, 몫 a와 b는 서로소(gcd(a,b)=1)여야 함"
+  }
+}

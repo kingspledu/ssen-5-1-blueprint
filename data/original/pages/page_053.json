@@ -1,0 +1,207 @@
+{
+  "page_id": "PAGE_053",
+  "page_number": 53,
+  "side": "recto",
+  "unit_id": "UNIT_002",
+  "stage_id": "STAGE_B2",
+  "page_type": "type_practice_two_column",
+  "dimensions_mm": {
+    "width": 217.77,
+    "height": 296.69
+  },
+  "frame": {
+    "component_id": "CMP_PAGE_FRAME_RECTO",
+    "top_right_ref": "빠른 정답 04쪽, 자세한 풀이 28쪽",
+    "unit_tab": {
+      "number": 2,
+      "label": "단원",
+      "color": "#B5D36A"
+    },
+    "footer_unit_title": "2. 약수와 배수",
+    "footer_page_number": "053",
+    "column_divider_x_mm": 106.5
+  },
+  "columns": {
+    "left": [
+      "TYPE_046",
+      "PROB_206",
+      "PROB_207",
+      "PROB_208"
+    ],
+    "right": [
+      "PROB_209",
+      "PROB_210"
+    ]
+  },
+  "reading_order": [
+    "TYPE_046",
+    "PROB_206",
+    "PROB_207",
+    "PROB_208",
+    "PROB_209",
+    "PROB_210"
+  ],
+  "blocks": [
+    {
+      "block_id": "TYPE_046",
+      "column": "left",
+      "component_id": "CMP_TYPE_CONCEPT_BOX",
+      "variant": "literacy_purple",
+      "type_number": "046",
+      "title": "최소공배수의 활용",
+      "concept_ref": "045쪽 2-6",
+      "special_tag": "문해력",
+      "position_mm": {
+        "x": 15.0,
+        "y": 25.5,
+        "width": 86.0,
+        "height": 50.0
+      },
+      "content": {
+        "example_box": "놀이공원에서 코끼리 열차는 3분마다, 토끼 열차는 4분마다 출발합니다. 지금 두 열차가 동시에 출발하였다면 다음번에 두 열차가 동시에 출발하는 때는 몇 분 후입니까?",
+        "annotation": "↳ 3과 4의 최소공배수",
+        "conclusion": "3과 4의 최소공배수는 12이므로 다음번에 두 열차가 동시에 출발하는 때는 12분 후입니다."
+      }
+    },
+    {
+      "block_id": "PROB_206",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 206,
+      "type_ref": "TYPE_046",
+      "difficulty": "B0",
+      "tags": [
+        "대표 문제"
+      ],
+      "position_mm": {
+        "x": 11.5,
+        "y": 80.5,
+        "width": 89.5,
+        "height": 42.0
+      },
+      "original_text": "어느 공장에서 ㉮ 기계는 8일마다, ㉯ 기계는 6일마다 점검을 합니다. 오늘 두 기계를 동시에 점검하였다면 다음번에 두 기계를 동시에 점검하는 날은 며칠 후입니까?",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "24일 후"
+      }
+    },
+    {
+      "block_id": "PROB_207",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 207,
+      "type_ref": "TYPE_046",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 11.5,
+        "y": 144.0,
+        "width": 89.5,
+        "height": 52.0
+      },
+      "original_text": "미소와 정훈이가 운동장을 일정한 빠르기로 걷고 있습니다. 미소는 5분마다, 정훈이는 4분마다 운동장을 한 바퀴 돕니다. 두 사람이 오후 4시에 출발점에서 같은 방향으로 동시에 출발할 때 다음번에 두 사람이 출발점에서 만나는 시각은 오후 몇 시 몇 분입니까?",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "오후 4시 20분"
+      }
+    },
+    {
+      "block_id": "PROB_208",
+      "column": "left",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 208,
+      "type_ref": "TYPE_046",
+      "difficulty": "B0",
+      "tags": [],
+      "position_mm": {
+        "x": 11.5,
+        "y": 218.0,
+        "width": 89.5,
+        "height": 44.0
+      },
+      "original_text": "가로가 20 cm, 세로가 15 cm인 직사각형 모양의 카드를 겹치지 않게 빈틈없이 늘어놓아 정사각형 모양을 만들려고 합니다. 만들 수 있는 가장 작은 정사각형의 한 변의 길이는 몇 cm입니까?",
+      "visual": null,
+      "answer_slot": {
+        "type": "bracket_single"
+      },
+      "verified_answer": {
+        "final": "60 cm"
+      }
+    },
+    {
+      "block_id": "PROB_209",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 209,
+      "type_ref": "TYPE_046",
+      "difficulty": "B+",
+      "tags": [],
+      "position_mm": {
+        "x": 107.5,
+        "y": 25.5,
+        "width": 89.5,
+        "height": 64.0
+      },
+      "original_text": "끈의 한쪽 끝을 시작점으로 하여 10 cm마다 파란색 점을 찍고, 8 cm마다 노란색 점을 찍었습니다. 두 색깔의 점을 처음으로 같은 곳에 찍을 때까지 파란색 점과 노란색 점을 각각 몇 번 찍었는지 구하시오. (단, 시작점에는 점을 찍지 않습니다.)",
+      "visual": null,
+      "answer_slot": {
+        "type": "labeled_two_line",
+        "labels": [
+          "파란색 점",
+          "노란색 점"
+        ]
+      },
+      "verified_answer": {
+        "파란색 점": "4번",
+        "노란색 점": "5번"
+      }
+    },
+    {
+      "block_id": "PROB_210",
+      "column": "right",
+      "component_id": "CMP_PROBLEM_CARD",
+      "problem_number": 210,
+      "type_ref": "TYPE_046",
+      "difficulty": "B+",
+      "tags": [
+        "서술형"
+      ],
+      "position_mm": {
+        "x": 107.5,
+        "y": 117.5,
+        "width": 89.5,
+        "height": 135.0
+      },
+      "original_text": "정선이는 2일마다, 민호는 5일마다 운동을 합니다. 두 사람이 7월 1일에 같이 운동을 했다면 7월 한 달 동안 두 사람은 운동을 모두 몇 번 같이 하게 되는지 풀이 과정을 쓰고, 답을 구하시오.",
+      "visual": {
+        "component_id": "CMP_STEPWISE_WRITING",
+        "steps": [
+          {
+            "step": "1단계",
+            "prompt": "7월 한 달 동안 두 사람이 같이 운동을 하는 날 모두 구하기",
+            "lines": 3
+          },
+          {
+            "step": "2단계",
+            "prompt": "7월 한 달 동안 두 사람은 운동을 모두 몇 번 같이 하게 되는지 구하기",
+            "lines": 2
+          }
+        ]
+      },
+      "answer_slot": {
+        "type": "stepwise_descriptive"
+      },
+      "verified_answer": {
+        "step1": "7월 1일, 11일, 21일, 31일",
+        "step2": "4번",
+        "final": "4번"
+      }
+    }
+  ]
+}

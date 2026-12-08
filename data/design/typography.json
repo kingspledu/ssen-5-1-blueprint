@@ -1,0 +1,53 @@
+{
+  "font_substitution_policy": "PDF has 0 embedded fonts (300dpi scan); mapped to visually matched Korean educational web fonts.",
+  "families": {
+    "body_serif": "'KoPubWorld Batang', 'Noto Serif KR', Georgia, serif",
+    "ui_sans": "'Pretendard', 'Noto Sans KR', sans-serif",
+    "math": "'KaTeX_Main', 'STIX Two Math', 'Noto Serif KR', serif",
+    "handwriting_tag": "'Nanum Pen Script', 'Noto Sans KR', cursive"
+  },
+  "scale_pt": {
+    "type_badge_num": {
+      "size_pt": 11.5,
+      "weight": 800,
+      "family": "ui_sans"
+    },
+    "type_title": {
+      "size_pt": 10.5,
+      "weight": 700,
+      "family": "ui_sans"
+    },
+    "type_concept_body": {
+      "size_pt": 9.0,
+      "weight": 400,
+      "line_height": 1.55,
+      "family": "ui_sans"
+    },
+    "problem_number": {
+      "size_pt": 13.5,
+      "weight": 800,
+      "family": "ui_sans"
+    },
+    "problem_stem": {
+      "size_pt": 10.2,
+      "weight": 400,
+      "line_height": 1.62,
+      "family": "body_serif"
+    },
+    "problem_stem_bold": {
+      "size_pt": 10.2,
+      "weight": 700,
+      "family": "body_serif"
+    },
+    "running_ref": {
+      "size_pt": 7.5,
+      "weight": 500,
+      "family": "ui_sans"
+    },
+    "footer_page_num": {
+      "size_pt": 11.0,
+      "weight": 800,
+      "family": "ui_sans"
+    }
+  }
+}
